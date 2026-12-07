@@ -33,9 +33,9 @@ SELECT e.first_name, e.last_name, COUNT(a.animal_id) AS total_animals
 FROM vet v
 JOIN employee e
 ON v.employee_id = e.employee_id
-LEFT JOIN animal a
+JOIN animal a
 ON v.employee_id = a.employee_id
-GROUP BY e.employee_id, e.first_name, e.last_name;
+GROUP BY e.last_name, e.first_name;
 
 -- To clear the tables
 DROP TABLE IF EXISTS Animal;
