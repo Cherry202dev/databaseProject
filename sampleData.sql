@@ -1,0 +1,76 @@
+INSERT INTO Employee VALUES
+(1, 'John', 'Smith', 'john.smith@email.com', 'Vet', '555-1001'),
+(2, 'Sarah', 'Johnson', 'sarah.j@email.com', 'Vet', '555-1002'),
+(3, 'Michael', 'Brown', 'michael.b@email.com', 'Vet', '555-1003'),
+(4, 'Emily', 'Davis', 'emily.d@email.com', 'Vet', '555-1004'),
+(5, 'David', 'Wilson', 'david.w@email.com', 'Vet', '555-1005'),
+(6, 'Jessica', 'Taylor', 'jessica.t@email.com', 'Vet', '555-1006'),
+(7, 'Daniel', 'Anderson', 'daniel.a@email.com', 'Vet', '555-1007'),
+(8, 'Ashley', 'Thomas', 'ashley.t@email.com', 'Vet', '555-1008'),
+(9, 'James', 'Jackson', 'james.j@email.com', 'Vet', '555-1009'),
+(10, 'Amanda', 'White', 'amanda.w@email.com', 'Vet', '555-1010'),
+(11, 'Robert', 'Martin', 'robert.m@email.com', 'Receptionist', '555-1011'),
+(12, 'Jennifer', 'Lee', 'jennifer.l@email.com', 'Assistant', '555-1012'),
+(13, 'William', 'Clark', 'william.c@email.com', 'Manager', '555-1013'),
+(14, 'Sophia', 'Lewis', 'sophia.l@email.com', 'Assistant', '555-1014'),
+(15, 'Matthew', 'Walker', 'matthew.w@email.com', 'Receptionist', '555-1015');
+
+INSERT INTO Vet VALUES
+(1, 'Surgery'),
+(2, 'Emergency'),
+(3, 'General Care'),
+(4, 'Dentistry'),
+(5, 'Surgery'),
+(6, 'Dermatology'),
+(7, 'General Care'),
+(8, 'Emergency'),
+(9, 'Dentistry'),
+(10, 'Dermatology');
+
+INSERT INTO Animal VALUES
+(101, 'Male', 'Healthy', 3, 'Max', 1),
+(102, 'Female', 'Under Treatment', 5, 'Bella', 2),
+(103, 'Male', 'Healthy', 2, 'Charlie', 3),
+(104, 'Female', 'Recovering', 4, 'Luna', 4),
+(105, 'Male', 'Healthy', 1, 'Rocky', 5),
+(106, 'Female', 'Under Treatment', 7, 'Daisy', 6),
+(107, 'Male', 'Healthy', 6, 'Buddy', 7),
+(108, 'Female', 'Recovering', 3, 'Lucy', 8),
+(109, 'Male', 'Healthy', 2, 'Milo', 9),
+(110, 'Female', 'Under Treatment', 8, 'Molly', 10),
+(111, 'Male', 'Healthy', 4, 'Oscar', 1),
+(112, 'Female', 'Healthy', 1, 'Coco', 2),
+(113, 'Male', 'Recovering', 9, 'Leo', 5),
+(114, 'Female', 'Healthy', 5, 'Lily', 4),
+(115, 'Male', 'Under Treatment', 3, 'Toby', 1);
+
+INSERT INTO Customer VALUES
+(201, 'Oliver', 'Harris', 'oliver@email.com', 32, '555-2001'),
+(202, 'Emma', 'Martin', 'emma@email.com', 28, '555-2002'),
+(203, 'Noah', 'Thompson', 'noah@email.com', 41, '555-2003'),
+(204, 'Ava', 'Garcia', 'ava@email.com', 35, '555-2004'),
+(205, 'Liam', 'Martinez', 'liam@email.com', 24, '555-2005'),
+(206, 'Isabella', 'Robinson', 'isabella@email.com', 30, '555-2006'),
+(207, 'Ethan', 'Clark', 'ethan@email.com', 45, '555-2007'),
+(208, 'Mia', 'Rodriguez', 'mia@email.com', 27, '555-2008'),
+(209, 'Lucas', 'Lewis', 'lucas@email.com', 38, '555-2009'),
+(210, 'Amelia', 'Walker', 'amelia@email.com', 29, '555-2010'),
+(211, 'Benjamin', 'Hall', 'ben@email.com', 52, '555-2011'),
+(212, 'Charlotte', 'Allen', 'charlotte@email.com', 33, '555-2012'),
+(213, 'Henry', 'Young', 'henry@email.com', 22, '555-2013'),
+(214, 'Harper', 'King', 'harper@email.com', 40, '555-2014'),
+(215, 'Alexander', 'Wright', 'alex@email.com',  30, NULL);
+
+INSERT INTO Membership VALUES
+(301, 'Active', 201),
+(302, 'Active', 202),
+(303, 'Expired', 203),
+(304, 'Active', 204),
+(305, 'Expired', 205),
+(306, 'Active', 206),
+(307, 'Expired', 207),
+(308, 'Active', 208),
+(309, 'Active', 209),
+(310, 'Active', 210),
+(311, 'Active', 201),
+(312, 'Expired', 204);
