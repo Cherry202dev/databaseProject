@@ -29,13 +29,11 @@ FROM employee e
 LEFT JOIN Vet v
 ON e.employee_id = v.employee_id;
 
-SELECT e.first_name, e.last_name, COUNT(a.animal_id) AS total_animals
+SELECT e.employee_id, e.last_name, e.role
 FROM vet v
 JOIN employee e
 ON v.employee_id = e.employee_id
-JOIN animal a
-ON v.employee_id = a.employee_id
-GROUP BY e.last_name, e.first_name;
+GROUP BY e.employee_id, e.role, e.last_name;
 
 -- To clear the tables
 DROP TABLE IF EXISTS Animal;
