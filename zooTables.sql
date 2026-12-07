@@ -1,5 +1,3 @@
-USE world_xs8;
-
 CREATE TABLE Employee(
 	employee_id INT PRIMARY KEY,
 	first_name VARCHAR(50) NOT NULL,
@@ -59,16 +57,3 @@ CREATE TABLE Membership(
     FOREIGN KEY (customer_id) 
     REFERENCES Customer(customer_id) ON DELETE RESTRICT
 );
-
-USE world_xs8;
-SELECT *
-FROM animal a
-JOIN Employee e
-ON a.employee_id = e.employee_id;
-
-
-DROP TABLE IF EXISTS Animal;
-DROP TABLE IF EXISTS Vet;
-DROP TABLE IF EXISTS Membership;
-DROP TABLE IF EXISTS Customer;
-DROP TABLE IF EXISTS Employee;
