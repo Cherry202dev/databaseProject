@@ -1,3 +1,5 @@
+USE zoodb; -- zoodb gets replaced with your own database name
+
 INSERT INTO Employee VALUES
 (1, 'James', 'Wilson', 'jwilson@zoo.com', 'Veterinarian', 35, '920-555-0101'),
 (2, 'Sarah', 'Miller', 'smiller@zoo.com', 'Veterinarian', 29, '920-555-0102'),
