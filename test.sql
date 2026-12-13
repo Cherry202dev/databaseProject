@@ -1,39 +1,23 @@
-USE world_xs8; -- world_xs8 gets replaced with your own Schema
+USE zoodb; -- zoodb gets replaced with your own database name
 
-SELECT *
-FROM animal a
-JOIN employee e
-ON a.employee_id = e.employee_id;
-
-SELECT a.name AS animal_name,
-       e.first_name,
-       e.last_name
-FROM animal a
-JOIN vet v
-ON a.employee_id = v.employee_id
-JOIN employee e
-ON v.employee_id = e.employee_id;
-
-SELECT *
+SELECT animal_id, name, mass, status
 FROM animal
 WHERE status = 'Healthy';
 
-SELECT c.first_name, c.last_name, m.status
+SELECT status, COUNT(*) AS total
+FROM animal
+GROUP BY status;
+
+SELECT a.name AS animal_name, s.common_name, s.species_name
+FROM animal a
+JOIN species s
+ON a.species_id = s.species_id;
+
+SELECT c.customer_id, CONCAT(c.first_name, ' ', c.last_name) AS customer_name, c.email, m.membership_id, m.status
 FROM customer c
 JOIN membership m
-ON c.customer_id = m.customer_id
-WHERE m.status = 'Active';
+ON c.customer_id = m.customer_id;
 
-SELECT *
-FROM employee e
-LEFT JOIN Vet v
-ON e.employee_id = v.employee_id;
-
-SELECT e.employee_id, e.last_name, e.role
-FROM vet v
-JOIN employee e
-ON v.employee_id = e.employee_id
-GROUP BY e.employee_id, e.role, e.last_name;
 
 -- To clear the tables
 DROP TABLE IF EXISTS Animal;
@@ -41,3 +25,7 @@ DROP TABLE IF EXISTS Vet;
 DROP TABLE IF EXISTS Membership;
 DROP TABLE IF EXISTS Customer;
 DROP TABLE IF EXISTS Employee;
+DROP TABLE IF EXISTS specieshabitat;
+DROP TABLE IF EXISTS species;
+DROP TABLE IF EXISTS genus;
+DROP TABLE IF EXISTS habitat;
