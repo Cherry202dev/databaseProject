@@ -21,7 +21,7 @@ Instructions
 5. Use test.sql to see possible queries.
    
 Contents
-1. Python code to generate unique employees or customers. (credit goes to Connor Pearson for creating the code).
+1. Python code to generate unique employees or customers. (credit goes to Connor Pearson for creating the python code).
 2. Zoo tables
 3. Sample data
 4. querie examples
