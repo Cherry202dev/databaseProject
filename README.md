@@ -10,7 +10,7 @@ Instructions
    
 3. You can either follow use 3a instructions to use large amount of data or 3b to use 15-30 entries per table.
   
-   3a. Use the databaseData folder to find the employee and customer generater code. Execute them if you would like (some is already generated if you            would like to use pre-generated files) and then use the rest of the files to populate the database,
+   3a. Use the databaseData folder to find the employee and customer generater code. Execute them if you would like (some is already generated          if you would like to use pre-generated files) and then use the rest of the files to populate the database,
    - First execute the genus.csv and habitat.csv files.
    - Next, the species.csv and then speciesHabitat.csv.
    - Next, animal.csv then the bird.csv and finally reptile.csv.
@@ -30,3 +30,9 @@ Results
 
 A starter Zoo database that allow users to use a functioning database containing 
 zoo-related tables for business practice or simply additional SQL practice.
+
+Disclaimer
+
+The files are split up for easier import. However, if wanted the animalEverything.csv, birdEverything.csv, and reptileEverything.csv
+has every column related to the project.
+
