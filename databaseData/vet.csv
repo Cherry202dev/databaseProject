@@ -1,0 +1,104 @@
+employee_id,Section,Treatment
+2,Amphibians,Medication
+4,Invertebrates,Medication
+6,Mammals,Medication
+7,Amphibians,Dental & Surgical Care
+11,Amphibians,Routine Care
+12,Invertebrates,Routine Care
+14,Amphibians,Rehab
+15,Invertebrates,Rehab
+16,Amphibians,Rehab
+19,Mammals,Medication
+20,Invertebrates,Routine Care
+22,Mammals,Routine Care
+23,Reptiles,Routine Care
+27,Birds,Rehab
+28,Invertebrates,Dental & Surgical Care
+31,Aquatic Animals,Rehab
+34,Reptiles,Rehab
+37,Reptiles,Rehab
+39,Aquatic Animals,Routine Care
+41,Amphibians,Medication
+44,Reptiles,Rehab
+45,Mammals,Rehab
+46,Reptiles,Medication
+50,Mammals,Dental & Surgical Care
+52,Aquatic Animals,Dental & Surgical Care
+54,Aquatic Animals,Routine Care
+55,Aquatic Animals,Rehab
+56,Birds,Dental & Surgical Care
+58,Amphibians,Routine Care
+61,Birds,Rehab
+67,Mammals,Medication
+69,Mammals,Dental & Surgical Care
+70,Amphibians,Dental & Surgical Care
+72,Amphibians,Medication
+74,Aquatic Animals,Dental & Surgical Care
+75,Reptiles,Dental & Surgical Care
+76,Birds,Medication
+79,Reptiles,Medication
+83,Birds,Medication
+84,Birds,Dental & Surgical Care
+85,Aquatic Animals,Routine Care
+88,Birds,Dental & Surgical Care
+89,Mammals,Dental & Surgical Care
+90,Reptiles,Medication
+95,Aquatic Animals,Dental & Surgical Care
+98,Birds,Rehab
+100,Amphibians,Routine Care
+103,Birds,Medication
+107,Reptiles,Routine Care
+108,Reptiles,Routine Care
+109,Aquatic Animals,Rehab
+110,Aquatic Animals,Routine Care
+111,Birds,Medication
+117,Aquatic Animals,Medication
+118,Mammals,Medication
+119,Birds,Rehab
+120,Aquatic Animals,Routine Care
+122,Aquatic Animals,Routine Care
+124,Mammals,Medication
+125,Birds,Dental & Surgical Care
+127,Birds,Medication
+128,Aquatic Animals,Dental & Surgical Care
+129,Reptiles,Rehab
+131,Aquatic Animals,Routine Care
+133,Aquatic Animals,Routine Care
+134,Mammals,Medication
+135,Mammals,Rehab
+136,Birds,Routine Care
+140,Reptiles,Medication
+141,Aquatic Animals,Rehab
+147,Reptiles,Routine Care
+148,Mammals,Routine Care
+149,Invertebrates,Medication
+151,Mammals,Routine Care
+153,Aquatic Animals,Rehab
+155,Reptiles,Dental & Surgical Care
+156,Reptiles,Routine Care
+157,Reptiles,Rehab
+159,Reptiles,Dental & Surgical Care
+161,Reptiles,Rehab
+163,Birds,Rehab
+164,Invertebrates,Rehab
+165,Birds,Medication
+167,Reptiles,Dental & Surgical Care
+168,Mammals,Routine Care
+170,Aquatic Animals,Medication
+171,Aquatic Animals,Dental & Surgical Care
+173,Birds,Dental & Surgical Care
+174,Reptiles,Rehab
+176,Aquatic Animals,Medication
+179,Aquatic Animals,Dental & Surgical Care
+181,Mammals,Dental & Surgical Care
+185,Invertebrates,Medication
+187,Mammals,Routine Care
+188,Invertebrates,Rehab
+189,Reptiles,Dental & Surgical Care
+190,Birds,Dental & Surgical Care
+194,Invertebrates,Dental & Surgical Care
+195,Mammals,Dental & Surgical Care
+196,Birds,Routine Care
+197,Birds,Rehab
+198,Birds,Rehab
+199,Mammals,Routine Care

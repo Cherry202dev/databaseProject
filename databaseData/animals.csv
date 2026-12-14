@@ -1,0 +1,574 @@
+animal_id,name,mass,status,employee_id,species_id
+1,Leo,250.0,Under Treatment,135,1
+2,Tigger,300.0,Under Treatment,134,2
+3,Peanut,6000.0,Under Treatment,124,3
+4,Finley,570.0,Recovering,122,4
+5,Lupin,60.0,Recovering,89,5
+6,Bubbles,300.0,Recovering,176,6
+7,Pandy,120.0,Recovering,67,7
+8,Waddles,40.0,Healthy,196,8
+9,Chester,65.0,Under Treatment,45,9
+10,Teddy,700.0,Recovering,22,10
+11,Fenn,14.0,Healthy,19,11
+12,Moby,150000.0,Recovering,31,12
+13,Eaglet,6.3,Under Treatment,163,13
+14,Snapper,1000.0,Healthy,108,14
+15,Cobrao,9.0,Under Treatment,46,15
+16,Dragonkins,90.0,Recovering,189,16
+17,Tuck,160.0,Recovering,157,17
+18,Jumpy,0.01,Healthy,2,Null
+19,Axolotlbug,0.25,Recovering,70,18
+20,Bepuff,0.0001,Under Treatment,28,19
+21,Koko,200.0,Healthy,134,20
+22,Holly,1500.0,Healthy,124,21
+23,Jag,100.0,Healthy,118,22
+24,Mellow,5.0,Under Treatment,89,23
+25,Roo,90.0,Under Treatment,69,24
+26,Euca,14.0,Healthy,67,25
+27,Orcao,5000.0,Under Treatment,50,26
+28,Leo,55.0,Healthy,45,27
+29,Biscuit,30.0,Healthy,22,28
+30,Mochi,4.5,Under Treatment,19,29
+31,Biscuit,500.0,Under Treatment,6,30
+32,Bobo,360.0,Under Treatment,199,31
+33,Clover,2.0,Recovering,195,32
+34,Hedgehogpie,1.0,Healthy,187,33
+35,Olive,0.5,Healthy,111,34
+36,Derry,90.0,Under Treatment,168,35
+37,Ally,360.0,Recovering,189,36
+38,Butty,0.0005,Healthy,4,37
+39,Raffy,1200.0,Recovering,135,38
+40,Ziggy,350.0,Under Treatment,134,39
+41,Spotty,60.0,Under Treatment,124,40
+42,Nosey,2300.0,Recovering,118,Null
+43,Chimpbug,60.0,Recovering,89,41
+44,Bamboo,6.0,Healthy,69,42
+45,Splash,45.0,Recovering,120,43
+46,Whaley,30000.0,Under Treatment,55,44
+47,Rocky,8.0,Recovering,45,45
+48,Scout,0.8,Under Treatment,22,46
+49,Octopusie,3.0,Healthy,74,Null
+50,Jelly,2.0,Healthy,176,Null
+51,Tarano,0.085,Healthy,12,Null
+52,Dragonkins,0.5,Recovering,107,47
+53,Pythonbean,1.8,Healthy,44,48
+54,Chamboo,0.15,Under Treatment,174,Null
+55,Flossie,3.5,Under Treatment,163,49
+56,Peacockpuff,5.0,Healthy,111,50
+57,Clownbop,0.03,Under Treatment,133,51
+58,Seahorspie,0.01,Under Treatment,109,Null
+59,Bruce,0.03,Under Treatment,134,Null
+60,Chip,0.55,Healthy,124,52
+61,Ollie,10.0,Recovering,110,Null
+62,Moosy,540.0,Recovering,89,53
+63,Bisono,1000.0,Recovering,69,54
+64,Cami,600.0,Healthy,67,55
+65,Orangbean,75.0,Under Treatment,50,56
+66,Cougarboo,80.0,Under Treatment,45,57
+67,Capybarabug,55.0,Healthy,22,58
+68,Hyenapuff,60.0,Recovering,19,59
+69,Impalabop,60.0,Under Treatment,6,60
+70,Ibexpie,100.0,Healthy,199,61
+71,Quokkaito,4.0,Healthy,195,62
+72,Uakarister,3.5,Healthy,187,63
+73,Urialie,90.0,Under Treatment,181,64
+74,Bruce,0.04,Healthy,168,65
+75,Vaquitao,50.0,Under Treatment,179,66
+76,Xeruskins,0.7,Under Treatment,148,67
+77,Yakbean,600.0,Under Treatment,135,68
+78,Weaselboo,0.1,Recovering,134,69
+79,Wombatbug,30.0,Healthy,124,70
+80,Platypuspuff,1.5,Under Treatment,118,71
+81,Manatebop,500.0,Healthy,89,72
+82,Leo,300.0,Healthy,141,73
+83,Puddles,100.0,Recovering,110,74
+84,Marty,2.2,Under Treatment,50,75
+85,Foxy,1.2,Recovering,45,76
+86,Narwhaly,1600.0,Under Treatment,22,77
+87,Bucky,12.0,Under Treatment,19,78
+88,Molkins,0.11,Recovering,6,79
+89,Mousbean,0.02,Recovering,199,80
+90,Ratboo,0.5,Recovering,195,81
+91,Chipmunkbug,0.1,Under Treatment,187,82
+92,Skunkpuff,6.0,Healthy,181,83
+93,Coyotbop,20.0,Under Treatment,168,84
+94,Opossumpie,6.0,Healthy,151,85
+95,Harito,5.0,Under Treatment,148,86
+96,Pangolinster,15.0,Under Treatment,135,87
+97,Okapiie,250.0,Under Treatment,134,88
+98,Wolvy,20.0,Recovering,124,89
+99,Aardvarko,60.0,Recovering,118,90
+100,Muskoxkins,300.0,Healthy,89,91
+101,Acorn,0.15,Under Treatment,69,92
+102,Caimanboo,40.0,Under Treatment,129,93
+103,Bullfrogbug,0.5,Recovering,75,94
+104,Freddy,0.015,Healthy,11,95
+105,Toadbop,1.0,Healthy,100,96
+106,Salampie,0.04,Recovering,58,97
+107,Salamito,0.13,Under Treatment,14,98
+108,Jumpy,3.3,Under Treatment,2,99
+109,Hoppy,0.005,Recovering,70,Null
+110,Freddy,0.008,Healthy,16,100
+111,Hellbo,1.5,Under Treatment,90,101
+112,Newtkins,0.01,Recovering,72,102
+113,Toadbean,0.05,Under Treatment,41,103
+114,Jumpy,0.008,Recovering,11,104
+115,Hoppy,0.3,Recovering,100,105
+116,Freddy,0.06,Recovering,58,106
+117,Toadbop,0.04,Under Treatment,14,107
+118,Salampie,0.013,Recovering,2,108
+119,Freddy,0.06,Recovering,70,109
+120,Caecister,0.1,Recovering,16,Null
+121,Ostrichie,130.0,Recovering,198,110
+122,Hummiy,0.003,Recovering,165,Null
+123,Peaches,0.4,Healthy,119,111
+124,Hootie,2.0,Recovering,84,112
+125,Toucanbean,0.6,Recovering,27,113
+126,Puffinboo,0.4,Under Treatment,173,114
+127,Kingfbug,0.04,Healthy,125,Null
+128,Hawkpuff,1.2,Recovering,88,115
+129,Buddy,4.5,Under Treatment,56,116
+130,Budgpie,0.035,Under Treatment,190,117
+131,Cockaito,0.09,Recovering,127,118
+132,Whoo,1.4,Under Treatment,98,119
+133,Falconie,0.9,Recovering,61,120
+134,Raveny,1.2,Healthy,196,121
+135,Cardinalo,0.045,Recovering,136,122
+136,Jakins,0.085,Healthy,103,123
+137,Robinbean,0.077,Under Treatment,76,124
+138,Mallardboo,1.1,Recovering,197,125
+139,Ibisbug,1.5,Recovering,163,Null
+140,Quailpuff,0.1,Healthy,111,126
+141,Vulturbop,8.0,Under Treatment,83,Null
+142,Kiwipie,2.5,Under Treatment,198,127
+143,Mockiito,0.05,Under Treatment,165,128
+144,Robinster,0.02,Recovering,119,129
+145,Magpiie,0.23,Under Treatment,84,130
+146,Blacky,0.1,Healthy,27,131
+147,Crowo,0.5,Under Treatment,173,132
+148,Pigeonkins,0.4,Under Treatment,125,133
+149,Pearl,12.0,Recovering,88,134
+150,Goldfishboo,0.3,Under Treatment,52,135
+151,Fishbug,0.002,Under Treatment,153,136
+152,Salmonpuff,4.5,Recovering,117,137
+153,Rabop,1400.0,Healthy,54,138
+154,Finley,19000.0,Healthy,170,139
+155,Puffito,1.2,Healthy,120,Null
+156,Anglster,25.0,Recovering,55,Null
+157,Tangie,0.6,Healthy,171,140
+158,Sharky,230.0,Under Treatment,122,Null
+159,Tunao,450.0,Healthy,74,141
+160,Swordkins,450.0,Recovering,176,142
+161,Piranhabean,1.5,Under Treatment,128,143
+162,Koiboo,5.0,Recovering,85,144
+163,Guppbug,0.0002,Healthy,179,145
+164,Eelpuff,15.0,Under Treatment,131,Null
+165,Stingrabop,30.0,Healthy,95,Null
+166,Finley,600.0,Recovering,31,146
+167,Sharky,130.0,Recovering,133,147
+168,Eelster,20.0,Healthy,109,148
+169,Tetraie,0.0008,Healthy,39,149
+170,Blobfishy,2.0,Recovering,141,150
+171,Eelo,2.5,Under Treatment,110,151
+172,Finley,1100.0,Recovering,52,152
+173,Ladybugbean,2e-05,Healthy,149,Null
+174,Antboo,5e-06,Under Treatment,15,Null
+175,Mantisbug,0.005,Recovering,194,Null
+176,Dragopuff,0.001,Under Treatment,164,Null
+177,Grassbop,0.0003,Under Treatment,20,Null
+178,Fireflpie,3e-05,Healthy,4,Null
+179,Mosquitoito,2.5e-06,Under Treatment,185,Null
+180,Beetlster,0.03,Under Treatment,28,Null
+181,Cockrie,0.0008,Recovering,12,Null
+182,Crickety,0.0005,Healthy,188,Null
+183,Bumblo,0.0003,Healthy,46,153
+184,Waspkins,0.0001,Healthy,15,154
+185,Hornetbean,0.001,Healthy,157,155
+186,Termitboo,1e-05,Under Treatment,164,Null
+187,Beetlbug,0.005,Healthy,20,156
+188,Beetlpuff,0.003,Under Treatment,4,157
+189,Cicadabop,0.002,Under Treatment,185,Null
+190,Houseflpie,2e-05,Under Treatment,140,158
+191,Fleaito,5e-07,Healthy,12,Null
+192,Mothster,0.002,Healthy,188,159
+193,Yelloie,4e-05,Healthy,149,Null
+194,Mantisy,0.003,Under Treatment,15,160
+195,Starfisho,0.5,Under Treatment,153,Null
+196,Lobsterkins,2.0,Healthy,117,161
+197,Crabbean,0.1,Healthy,54,Null
+198,Snailboo,0.012,Under Treatment,4,Null
+199,Scorpionbug,0.03,Healthy,185,Null
+200,Urchinpuff,0.1,Recovering,55,Null
+201,Earthbop,0.005,Recovering,12,Null
+202,Squidpie,275.0,Under Treatment,122,Null
+203,Clamito,200.0,Under Treatment,74,162
+204,Cuttlster,2.0,Healthy,176,163
+205,Nautilusie,1.3,Healthy,128,164
+206,Craby,0.45,Recovering,85,165
+207,Shrimpo,0.06,Recovering,20,166
+208,Crabkins,2.0,Recovering,131,167
+209,Centibean,0.01,Under Treatment,185,Null
+210,Milliboo,0.02,Healthy,28,Null
+211,Spiderbug,0.001,Healthy,140,168
+212,Spiderpuff,0.0005,Healthy,188,Null
+213,Coralbop,1.0,Recovering,39,Null
+214,Crabpie,4.0,Under Treatment,141,169
+215,Bunnito,0.001,Recovering,110,170
+216,Spiderster,0.001,Recovering,164,171
+217,Iguanaie,5.0,Recovering,37,172
+218,Geckoy,0.06,Healthy,167,173
+219,Rattlo,1.8,Healthy,155,174
+220,Tortoiskins,250.0,Under Treatment,107,175
+221,Anacondabean,70.0,Recovering,44,176
+222,Constboo,15.0,Healthy,174,177
+223,Monsterbug,0.7,Recovering,156,178
+224,Snapper,410.0,Recovering,108,179
+225,Noodle,0.9,Under Treatment,46,180
+226,Gharialpie,250.0,Recovering,189,181
+227,Lizardito,0.6,Healthy,157,182
+228,Speedy,14.0,Under Treatment,129,183
+229,Sassy,0.15,Recovering,75,184
+230,Monitory,20.0,Healthy,23,185
+231,Addero,0.1,Healthy,159,186
+232,Buddy,25.0,Recovering,118,187
+233,Wildbean,250.0,Recovering,89,188
+234,Sprinboo,40.0,Recovering,69,189
+235,Gazellbug,25.0,Healthy,67,190
+236,Buffalopuff,700.0,Under Treatment,50,191
+237,Ferretbop,1.5,Recovering,45,192
+238,Minkpie,1.5,Under Treatment,22,193
+239,Stoatito,0.3,Recovering,19,194
+240,Lemmingster,0.08,Recovering,6,195
+241,Shrewie,0.01,Healthy,199,196
+242,Mongoosy,2.0,Healthy,195,197
+243,Ayo,3.0,Healthy,187,198
+244,Tarsierkins,0.15,Healthy,181,199
+245,Gibbonbean,7.0,Under Treatment,168,200
+246,Baboonboo,30.0,Recovering,151,201
+247,Mandrillbug,35.0,Recovering,148,202
+248,Munchkin,20.0,Recovering,135,203
+249,Coco,8.0,Under Treatment,134,204
+250,Momo,4.0,Healthy,124,205
+251,Biscuit,1.5,Under Treatment,118,206
+252,Grounster,5.0,Under Treatment,89,207
+253,Martenie,1.5,Under Treatment,69,208
+254,Puddles,900.0,Under Treatment,31,209
+255,Sammy,230.0,Recovering,133,210
+256,Sealy,450.0,Recovering,109,211
+257,Blue,1400.0,Healthy,39,212
+258,Emuboo,40.0,Under Treatment,98,213
+259,Cassobug,60.0,Under Treatment,61,214
+260,Pelicanpuff,4.0,Healthy,196,215
+261,Storkbop,4.0,Under Treatment,136,216
+262,Cranpie,5.0,Under Treatment,103,217
+263,Heronito,1.5,Recovering,76,218
+264,Woodpster,0.1,Under Treatment,197,219
+265,Nugget,2.5,Healthy,163,220
+266,Turkey,8.0,Healthy,111,221
+267, honk,5.0,Recovering,83,222
+268,Woolly,80.0,Healthy,134,223
+269,Gigi,50.0,Recovering,124,224
+270,Oinkers,100.0,Recovering,118,225
+271,Albatbug,10.0,Under Treatment,84,226
+272,Sharky,200.0,Recovering,85,227
+273,Mako,100.0,Recovering,179,228
+274,Finley,150.0,Under Treatment,131,229
+275,Sunfishito,1000.0,Recovering,95,230
+276,Speedy,150.0,Under Treatment,34,231
+277,Shelly,400.0,Recovering,161,232
+278,Tuck,80.0,Under Treatment,147,233
+279,Speedy,0.5,Recovering,90,234
+280,Shelly,0.3,Under Treatment,37,235
+281,Bobo,350.0,Under Treatment,187,31
+282,Berri,150.0,Under Treatment,181,236
+283,Elkbug,320.0,Recovering,168,237
+284,Walruspuff,1200.0,Recovering,151,238
+285,Lynxbop,25.0,Recovering,148,239
+286,Bobcatpie,10.0,Under Treatment,135,240
+287,Donkeito,180.0,Healthy,134,241
+288,Llamaster,130.0,Under Treatment,124,242
+289,Alpacaie,70.0,Healthy,118,243
+290,Hamstery,0.15,Recovering,89,244
+291,Oinkers,1.0,Recovering,69,245
+292,Chinckins,0.5,Healthy,67,246
+293,Dillo,6.0,Under Treatment,23,247
+294,Damian,25.0,Healthy,45,248
+295,Mambabug,1.6,Under Treatment,140,249
+296,Spotty,18.0,Healthy,19,250
+297,Peanut,4000.0,Healthy,6,251
+298,Dingopie,17.0,Recovering,199,28
+299,Warthogito,80.0,Healthy,195,252
+300,Boarster,90.0,Healthy,187,225
+301,Teddy,45.0,Recovering,181,253
+302,Bobo,90.0,Under Treatment,168,254
+303,Berri,100.0,Healthy,151,255
+304,Daisy,180.0,Under Treatment,148,256
+305,Bambi,90.0,Under Treatment,135,257
+306,Caracalboo,14.0,Recovering,134,258
+307,Jackalbug,11.0,Healthy,124,259
+308,Dugongpuff,300.0,Healthy,118,260
+309,Bonobobop,40.0,Healthy,89,261
+310,Rocky,1100.0,Recovering,69,262
+311,Rino,2200.0,Under Treatment,67,263
+312,Moby,40000.0,Recovering,122,264
+313,Whaley,50000.0,Under Treatment,74,265
+314,Blue,7000.0,Healthy,176,266
+315,Catfisho,8.0,Recovering,128,267
+316,Troutkins,3.0,Under Treatment,85,268
+317,Cockatoobean,0.85,Recovering,88,269
+318,Hornbillboo,2.5,Under Treatment,56,270
+319,MooMoo,700.0,Under Treatment,187,271
+320,Reindeerpuff,120.0,Under Treatment,181,272
+321,Ocelotbop,12.0,Healthy,168,273
+322,Servalpie,12.0,Healthy,151,274
+323,Porcuito,9.0,Recovering,148,275
+324,Tapirster,250.0,Recovering,135,276
+325,Annie,40.0,Healthy,134,277
+326,Muskraty,1.2,Healthy,124,278
+327,Koko,180.0,Healthy,118,279
+328,Rocky,1500.0,Under Treatment,89,280
+329,Bassbean,2.0,Under Treatment,54,281
+330,Codboo,5.0,Under Treatment,170,282
+331,Lovebirdbug,0.05,Under Treatment,198,283
+332,Canarpuff,0.02,Healthy,165,284
+333,Pheasantbop,1.2,Healthy,119,285
+334,Rocky,2.5,Under Treatment,84,220
+335,Bugito,6e-06,Recovering,23,286
+336,Tickster,3e-06,Under Treatment,159,287
+337,Spiderie,0.001,Recovering,20,288
+338,Devily,10.0,Recovering,187,289
+339,Ospreo,1.6,Under Treatment,56,290
+340,Echidnakins,5.0,Under Treatment,168,291
+341,Gliderbean,0.12,Recovering,151,292
+342,Tuataraboo,1.0,Healthy,90,293
+343,Shoebillbug,5.5,Healthy,61,294
+344,Birdpuff,4.0,Healthy,196,295
+345,Bettabop,0.003,Recovering,39,136
+346,Barrapie,23.0,Recovering,141,296
+347,Macawito,1.0,Healthy,76,297
+348,Kestrelster,0.2,Recovering,197,298
+349,Coppie,0.3,Recovering,156,299
+350,Sidewy,0.15,Recovering,108,300
+351,Noodle,0.1,Under Treatment,54,301
+352,Monitorkins,15.0,Healthy,189,302
+353,Skinkbean,0.5,Recovering,157,303
+354,Newtboo,0.003,Recovering,11,304
+355,Widowbug,0.001,Recovering,75,168
+356,Antpuff,5e-05,Healthy,164,305
+357,Swallowbop,0.02,Healthy,173,306
+358,Nightpie,0.02,Under Treatment,125,307
+359,Prongito,50.0,Under Treatment,168,308
+360,Dolly,100.0,Recovering,151,309
+361,Kakapoie,3.0,Healthy,190,310
+362,Keay,0.9,Healthy,127,311
+363,Fossao,8.0,Under Treatment,134,312
+364,Numbatkins,0.5,Recovering,124,313
+365,Bilbbean,2.0,Recovering,118,314
+366,Quollboo,4.0,Under Treatment,89,315
+367,Cranbug,7.0,Under Treatment,103,316
+368,Condorpuff,10.0,Recovering,76,317
+369,Condorbop,12.0,Healthy,197,318
+370,Goshawkpie,1.2,Recovering,163,319
+371,Devilito,0.05,Healthy,108,320
+372,Taipanster,1.5,Healthy,46,321
+373,Adderie,6.0,Recovering,189,322
+374,Pythony,75.0,Healthy,157,323
+375,Olmo,0.02,Healthy,129,324
+376,Coelakins,80.0,Healthy,55,325
+377,Sawfishbean,350.0,Healthy,171,326
+378,Macawboo,1.5,Recovering,173,327
+379,Rattlbug,5.0,Healthy,140,328
+380,Chuckpuff,0.9,Healthy,79,329
+381,Anolbop,0.005,Recovering,34,330
+382,Antpie,3e-05,Under Treatment,188,331
+383,Insectito,0.003,Healthy,147,332
+384,Sparrowster,0.03,Recovering,98,333
+385,Goldfie,0.013,Healthy,61,334
+386,Tity,0.011,Healthy,196,335
+387,Tito,0.018,Recovering,136,336
+388,Loonkins,4.0,Recovering,103,337
+389,Boobbean,1.5,Under Treatment,76,338
+390,Frigaboo,1.5,Healthy,197,339
+391,Billy,80.0,Recovering,19,340
+392,Harpuff,1.5,Healthy,6,341
+393,Fisherbop,4.0,Under Treatment,199,342
+394,Apie,50.0,Healthy,195,343
+395,Guanacoito,100.0,Recovering,187,344
+396,Antelopster,40.0,Under Treatment,181,345
+397,Aardwolfie,10.0,Under Treatment,168,346
+398,Fenn,4.0,Under Treatment,151,347
+399,Hyenao,40.0,Healthy,148,348
+400,Nilgaikins,250.0,Under Treatment,135,349
+401,Blackbean,40.0,Recovering,134,350
+402,Dikboo,5.0,Under Treatment,124,351
+403,Takahbug,3.0,Under Treatment,190,352
+404,Lyrebirdpuff,1.0,Healthy,127,353
+405,Basiliskbop,0.2,Recovering,90,354
+406,Viperpie,8.0,Recovering,37,355
+407,Boomsito,0.5,Recovering,167,356
+408,Noodle,0.15,Healthy,155,184
+409,Geckoie,0.04,Under Treatment,107,357
+410,Chamy,0.15,Recovering,44,358
+411,Salamo,25.0,Under Treatment,7,359
+412,Mudpuppkins,0.15,Healthy,156,360
+413,Sharky,4000.0,Under Treatment,110,361
+414,Mako,200.0,Under Treatment,52,362
+415,Seadrbug,0.3,Healthy,153,363
+416,Seadrpuff,0.15,Under Treatment,117,364
+417,Oarfishbop,150.0,Healthy,54,365
+418,Harrierpie,0.35,Recovering,84,366
+419,Spoonito,1.2,Healthy,27,367
+420,Ibisster,1.0,Healthy,173,368
+421,Storkie,2.5,Under Treatment,125,369
+422,Jabiruy,8.0,Healthy,88,370
+423,Bowero,0.2,Healthy,56,371
+424,Gannetkins,3.0,Healthy,190,372
+425,Murrbean,1.0,Recovering,127,373
+426,Ptarmboo,0.5,Under Treatment,98,374
+427,Grousbug,0.6,Recovering,61,375
+428,Partrpuff,0.4,Under Treatment,196,376
+429,Chaffbop,0.025,Recovering,136,377
+430,Starlingpie,0.08,Healthy,103,378
+431,Swiftito,0.045,Healthy,76,379
+432,Rusty,1.1,Healthy,195,380
+433,Colobusie,9.0,Healthy,187,381
+434,Munchkin,5.0,Recovering,181,382
+435,Sifakao,3.5,Recovering,168,383
+436,Polecatkins,1.0,Recovering,151,192
+437,Dillo,4.0,Under Treatment,148,247
+438,Peccarboo,20.0,Under Treatment,135,384
+439,Woolly,80.0,Healthy,134,385
+440,Klipspuff,12.0,Recovering,124,386
+441,Bandibop,1.0,Under Treatment,118,387
+442,Quollpie,1.3,Recovering,89,388
+443,Taipanito,3.0,Healthy,79,389
+444,Boaster,1.5,Healthy,34,390
+445,Pythonie,1.5,Recovering,161,391
+446,Chamy,0.18,Healthy,147,392
+447,Toado,0.15,Recovering,14,393
+448,Mantellakins,0.002,Recovering,37,394
+449,Peeperbean,0.005,Healthy,167,395
+450,Jumpy,0.012,Healthy,16,396
+451,Lungfishbug,30.0,Healthy,95,397
+452,Sharky,600.0,Recovering,31,398
+453,Mako,150.0,Under Treatment,133,399
+454,Finley,130.0,Healthy,109,400
+455,Porbito,100.0,Recovering,39,401
+456,Mako,0.7,Healthy,141,402
+457,Lantie,0.008,Under Treatment,110,403
+458,Vipery,0.03,Healthy,52,404
+459,Eelo,0.7,Under Treatment,153,405
+460,Bonnkins,10.0,Under Treatment,117,406
+461,Guitabean,6.0,Under Treatment,54,407
+462,Torpedoboo,7.0,Recovering,170,408
+463,Abalonbug,1.0,Healthy,120,409
+464,Cucumberpuff,0.5,Under Treatment,55,410
+465,Dollarbop,0.03,Recovering,171,411
+466,Chitonpie,0.8,Under Treatment,122,412
+467,Starito,0.02,Under Treatment,74,413
+468,Starster,0.015,Recovering,176,414
+469,Jellie,2.0,Recovering,128,415
+470,Jelly,0.2,Recovering,85,416
+471,Shrimpo,0.005,Recovering,179,417
+472,Crabkins,18.0,Recovering,188,418
+473,Squidbean,0.7,Under Treatment,95,419
+474,Octopusboo,0.3,Under Treatment,31,420
+475,Octopusbug,30.0,Recovering,133,421
+476,Bobo,5e-07,Under Treatment,109,422
+477,Wormbop,0.005,Under Treatment,46,423
+478,Angelpie,0.003,Recovering,141,424
+479,Starfishito,3.0,Under Treatment,110,425
+480,Bester,0.0015,Under Treatment,28,426
+481,Bergy,12.0,Under Treatment,69,427
+482,Fenn,3.5,Under Treatment,67,428
+483,Macaquo,10.0,Recovering,50,429
+484,Holly,240.0,Healthy,45,430
+485,Munchkin,8.0,Healthy,194,431
+486,Coco,0.75,Recovering,19,432
+487,Wallabbug,18.0,Recovering,6,433
+488,Tuck,80.0,Under Treatment,147,434
+489,Nosey,2200.0,Under Treatment,195,435
+490,Rocky,800.0,Recovering,187,436
+491,Misty,300.0,Recovering,181,437
+492,Joey,7.5,Under Treatment,168,438
+493,Eaglet,4.8,Healthy,103,439
+494,Vultury,5.7,Under Treatment,76,440
+495,Vulturo,1.5,Recovering,197,441
+496,Heronkins,2.5,Healthy,163,442
+497,Olive,2.7,Recovering,111,443
+498,Macawboo,0.0,Healthy,83,444
+499,Woodpbug,0.29,Under Treatment,198,445
+500,Flickerpuff,0.13,Healthy,165,446
+501,Buzzardbop,0.83,Recovering,119,447
+502,Parakeetpie,0.12,Healthy,84,448
+503,Quackers,2.4,Recovering,27,449
+504,Buddy,4.7,Healthy,173,450
+505,Eaglet,5.2,Recovering,125,451
+506,Egrety,0.87,Under Treatment,88,452
+507,Pip,1.1,Under Treatment,56,453
+508,Penny,3.1,Healthy,190,454
+509,Waddles,5.9,Recovering,127,455
+510,Kitboo,1.1,Healthy,98,456
+511,Eaglet,7.8,Healthy,61,457
+512,Olive,0.15,Recovering,196,458
+513,Pip,11.7,Healthy,136,459
+514,Penny,4.8,Recovering,103,460
+515,Olive,0.47,Healthy,76,461
+516,Buntingster,0.02,Under Treatment,197,462
+517,Rookie,0.45,Under Treatment,163,463
+518,Crowy,0.43,Healthy,111,464
+519,Magpio,0.28,Healthy,83,465
+520,Killdeerkins,0.09,Healthy,198,466
+521,Mynabean,0.12,Recovering,165,467
+522,Parakeetboo,0.12,Under Treatment,119,468
+523,Ptarmbug,0.54,Recovering,84,469
+524,Crowpuff,0.45,Recovering,27,470
+525,Jabop,0.17,Healthy,173,471
+526,Eaglet,3.4,Healthy,125,472
+527,Pearl,5.6,Healthy,88,473
+528,Caperster,4.1,Recovering,56,474
+529,Gyrfaie,1.4,Healthy,190,475
+530,Hoatziny,0.7,Recovering,127,476
+531,Woodpo,0.51,Under Treatment,98,477
+532,Ducky,0.57,Under Treatment,61,478
+533,Jackdawbean,0.23,Recovering,196,479
+534,Roadrboo,0.38,Under Treatment,136,480
+535,Sparrbug,0.22,Healthy,103,481
+536,Kitpuff,0.73,Healthy,76,482
+537,Merlinbop,0.19,Recovering,197,483
+538,Titpie,0.008,Healthy,163,484
+539,Razorito,0.61,Recovering,111,485
+540,Hummister,0.0023,Under Treatment,28,486
+541,Goosey,1.9,Healthy,198,487
+542,Kestrely,0.12,Recovering,165,488
+543,Vulturo,1.9,Healthy,119,489
+544,Goldfkins,0.016,Healthy,84,490
+545,Anhingabean,1.35,Under Treatment,27,491
+546,Pigeonboo,0.5,Healthy,173,492
+547,Lorisbug,0.64,Healthy,187,493
+548,Bobo,130.0,Under Treatment,181,494
+549,Kinkajoubop,3.3,Recovering,168,495
+550,Civetpie,3.0,Under Treatment,151,496
+551,Warito,0.0,Healthy,120,497
+552,Bintuster,14.0,Healthy,135,498
+553,Wolfie,22.0,Healthy,134,499
+554,Dovy,0.13,Under Treatment,196,500
+555,Rato,0.035,Recovering,118,501
+556,Macaqukins,8.0,Healthy,89,502
+557,Sturgeonbean,0.0,Healthy,128,503
+558,Markhorboo,95.0,Under Treatment,67,504
+559,Sassy,0.0,Under Treatment,156,505
+560,Elandpuff,600.0,Recovering,45,506
+561,Cuckoobop,0.12,Under Treatment,83,507
+562,Oryxpie,150.0,Recovering,19,508
+563,Cormoito,3.1,Recovering,165,509
+564,Quetzalster,0.0,Recovering,119,510
+565,Kookaie,0.5,Under Treatment,84,511
+566,Kuduy,220.0,Under Treatment,187,512
+567,Marlino,150.0,Under Treatment,110,513
+568,Coatikins,4.0,Healthy,168,514
+569,Gullbean,1.0,Healthy,88,515
+570,Gerbilboo,0.096,Healthy,148,516
+571,Flossie,3.0,Under Treatment,190,517
+572,Gullpuff,0.31,Under Treatment,127,518
+573,Cormobop,1.8,Recovering,98,519

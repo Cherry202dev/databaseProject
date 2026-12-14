@@ -1,0 +1,574 @@
+animal_id,common_name,status,mass,employee_id,species_id,Primary Habitat,Continent,genus_id,genus_name,species_name,name
+1,Lion,Under Treatment,250.0,1,1,Null,Africa,1,Panthera,leo,Leo
+2,Tiger,Under Treatment,300.0,9,2,Null,Asia,1,Panthera,tigris,Tigger
+3,African Elephant,Under Treatment,6000.0,1,3,Null,Africa,2,Loxodonta,africana,Peanut
+4,Shortfin Mako Shark,Recovering,570.0,6,4,Null,Oceans,3,Isurus,oxyrinchus,Finley
+5,Gray Wolf,Recovering,60.0,9,5,Null,North America,4,Canis,lupus,Lupin
+6,Bottlenose Dolphin,Recovering,300.0,1,6,Null,Oceans,5,Tursiops,truncatus,Bubbles
+7,Giant Panda,Recovering,120.0,9,7,Null,Asia,6,Ailuropoda,melanoleuca,Pandy
+8,Emperor Penguin,Healthy,40.0,2,8,Null,Antarctica,7,Aptenodytes,forsteri,Waddles
+9,Cheetah,Under Treatment,65.0,1,9,Null,Africa,8,Acinonyx,jubatus,Chester
+10,Polar Bear,Recovering,700.0,9,10,Null,North America,9,Ursus,maritimus,Teddy
+11,Red Fox,Healthy,14.0,1,11,Null,North America,10,Vulpes,vulpes,Fenn
+12,Blue Whale,Recovering,150000.0,9,12,Null,Oceans,11,Balaenoptera,musculus,Moby
+13,Bald Eagle,Under Treatment,6.3,2,13,Null,North America,12,Haliaeetus,leucocephalus,Eaglet
+14,Saltwater Crocodile,Healthy,1000.0,3,14,Null,Asia,13,Crocodylus,porosus,Snapper
+15,King Cobra,Under Treatment,9.0,3,15,Null,Asia,14,Ophiophagus,hannah,Cobrao
+16,Komodo Dragon,Recovering,90.0,3,16,Null,Asia,15,Varanus,komodoensis,Dragonkins
+17,Green Sea Turtle,Recovering,160.0,3,17,Null,Oceans,16,Chelonia,mydas,Tuck
+18,Poison Dart Frog,Healthy,0.01,3,Null,Null,South America,Null,Null,Null,Jumpy
+19,Axolotl,Recovering,0.25,3,18,Null,North America,17,Ambystoma,mexicanum,Axolotlbug
+20,Honey Bee,Under Treatment,0.0001,3,19,Null,Europe,18,Apis,mellifera,Bepuff
+21,Gorilla,Healthy,200.0,1,20,Null,Africa,19,Gorilla,gorilla,Koko
+22,Hippopotamus,Healthy,1500.0,9,21,Null,Africa,20,Hippopotamus,amphibius,Holly
+23,Jaguar,Healthy,100.0,1,22,Null,South America,1,Panthera,onca,Jag
+24,Sloth,Under Treatment,5.0,9,23,Null,South America,21,Bradypus,variegatus,Mellow
+25,Red Kangaroo,Under Treatment,90.0,1,24,Null,Oceania,22,Osphranter,rufus,Roo
+26,Koala,Healthy,14.0,9,25,Null,Oceania,23,Phascolarctos,cinereus,Euca
+27,Orca,Under Treatment,5000.0,1,26,Null,Oceans,24,Orcinus,orca,Orcao
+28,Snow Leopard,Healthy,55.0,9,27,Null,Asia,1,Panthera,uncia,Leo
+29,Dog,Healthy,30.0,1,28,Null,Asia,4,Canis,familiaris,Biscuit
+30,Cat,Under Treatment,4.5,9,29,Null,Africa,25,Felis,catus,Mochi
+31,Horse,Under Treatment,500.0,1,30,Null,Asia,26,Equus,caballus,Biscuit
+32,Grizzly Bear,Under Treatment,360.0,9,31,Null,North America,9,Ursus,arctos,Bobo
+33,Rabbit,Recovering,2.0,1,32,Null,Europe,27,Oryctolagus,cuniculus,Clover
+34,Hedgehog,Healthy,1.0,9,33,Null,Europe,28,Erinaceus,europaeus,Hedgehogpie
+35,Barn Owl,Healthy,0.5,2,34,Null,Europe,29,Tyto,alba,Olive
+36,White-tailed Deer,Under Treatment,90.0,1,35,Null,North America,30,Odocoileus,virginianus,Derry
+37,American Alligator,Recovering,360.0,3,36,Null,North America,31,Alligator,mississippiensis,Ally
+38,Monarch Butterfly,Healthy,0.0005,3,37,Null,North America,32,Danaus,plexippus,Butty
+39,Giraffe,Recovering,1200.0,9,38,Null,Africa,33,Giraffa,camelopardalis,Raffy
+40,Zebra,Under Treatment,350.0,1,39,Null,Africa,26,Equus,quagga,Ziggy
+41,Leopard,Under Treatment,60.0,9,40,Null,Africa,1,Panthera,pardus,Spotty
+42,Rhinoceros,Recovering,2300.0,1,Null,Null,Africa,Null,Null,simum,Nosey
+43,Chimpanzee,Recovering,60.0,9,41,Null,Africa,34,Pan,troglodytes,Chimpbug
+44,Red Panda,Healthy,6.0,1,42,Null,Asia,35,Ailurus,fulgens,Bamboo
+45,Sea Otter,Recovering,45.0,9,43,Null,North America,36,Enhydra,lutris,Splash
+46,Humpback Whale,Under Treatment,30000.0,1,44,Null,Oceans,37,Megaptera,novaeangliae,Whaley
+47,Raccoon,Recovering,8.0,9,45,Null,North America,38,Procyon,lotor,Rocky
+48,Meerkat,Under Treatment,0.8,1,46,Null,Africa,39,Suricata,suricatta,Scout
+49,Octopus,Healthy,3.0,6,Null,Null,Oceans,Null,Null,vulgaris,Octopusie
+50,Jellyfish,Healthy,2.0,6,Null,Null,Oceans,Null,Null,Null,Jelly
+51,Tarantula,Healthy,0.085,3,Null,Null,North America,Null,Null,Null,Tarano
+52,Bearded Dragon,Recovering,0.5,3,47,Null,Oceania,40,Pogona,vitticeps,Dragonkins
+53,Ball Python,Healthy,1.8,3,48,Null,Africa,41,Python,regius,Pythonbean
+54,Chameleon,Under Treatment,0.15,3,Null,Null,Africa,Null,Null,Null,Chamboo
+55,Flamingo,Under Treatment,3.5,2,49,Null,Africa,42,Phoenicopterus,roseus,Flossie
+56,Peacock,Healthy,5.0,2,50,Null,Asia,43,Pavo,cristatus,Peacockpuff
+57,Clownfish,Under Treatment,0.03,6,51,Null,Oceans,44,Amphiprion,ocellaris,Clownbop
+58,Seahorse,Under Treatment,0.01,6,Null,Null,Oceans,45,Hippocampus,Null,Seahorspie
+59,Bat,Under Treatment,0.03,9,Null,Null,Africa,Null,Null,Null,Bruce
+60,Squirrel,Healthy,0.55,1,52,Null,North America,46,Sciurus,carolinensis,Chip
+61,Otter,Recovering,10.0,9,Null,Null,North America,Null,Null,Null,Ollie
+62,Moose,Recovering,540.0,1,53,Null,North America,47,Alces,alces,Moosy
+63,American Bison,Recovering,1000.0,9,54,Null,North America,48,Bison,bison,Bisono
+64,Camel,Healthy,600.0,1,55,Null,Africa,49,Camelus,dromedarius,Cami
+65,Orangutan,Under Treatment,75.0,9,56,Null,Asia,50,Pongo,pygmaeus,Orangbean
+66,Cougar,Under Treatment,80.0,1,57,Null,North America,51,Puma,concolor,Cougarboo
+67,Capybara,Healthy,55.0,9,58,Null,South America,52,Hydrochoerus,hydrochaeris,Capybarabug
+68,Spotted Hyena,Recovering,60.0,1,59,Null,Africa,53,Crocuta,crocuta,Hyenapuff
+69,Impala,Under Treatment,60.0,9,60,Null,Africa,54,Aepyceros,melampus,Impalabop
+70,Ibex,Healthy,100.0,1,61,Null,Europe,55,Capra,ibex,Ibexpie
+71,Quokka,Healthy,4.0,9,62,Null,Oceania,56,Setonix,brachyurus,Quokkaito
+72,Uakari,Healthy,3.5,1,63,Null,South America,57,Cacajao,calvus,Uakarister
+73,Urial,Under Treatment,90.0,9,64,Null,Asia,58,Ovis,vignei,Urialie
+74,Vampire Bat,Healthy,0.04,1,65,Null,South America,59,Desmodus,rotundus,Bruce
+75,Vaquita,Under Treatment,50.0,6,66,Null,North America,60,Phocoena,sinus,Vaquitao
+76,Xerus,Under Treatment,0.7,9,67,Null,Africa,61,Xerus,inauris,Xeruskins
+77,Yak,Under Treatment,600.0,1,68,Null,Asia,62,Bos,grunniens,Yakbean
+78,Weasel,Recovering,0.1,9,69,Null,Europe,63,Mustela,nivalis,Weaselboo
+79,Wombat,Healthy,30.0,1,70,Null,Oceania,64,Vombatus,ursinus,Wombatbug
+80,Platypus,Under Treatment,1.5,9,71,Null,Oceania,65,Ornithorhynchus,anatinus,Platypuspuff
+81,Manatee,Healthy,500.0,1,72,Null,North America,66,Trichechus,manatus,Manatebop
+82,Sea Lion,Healthy,300.0,9,73,Null,North America,67,Zalophus,californianus,Leo
+83,Harbor Seal,Recovering,100.0,1,74,Null,North America,68,Phoca,vitulina,Puddles
+84,Ring-Tailed Lemur,Under Treatment,2.2,9,75,Null,Africa,69,Lemur,catta,Marty
+85,Fennec Fox,Recovering,1.2,1,76,Null,Africa,10,Vulpes,zerda,Foxy
+86,Narwhal,Under Treatment,1600.0,9,77,Null,North America,70,Monodon,monoceros,Narwhaly
+87,Badger,Under Treatment,12.0,1,78,Null,Europe,71,Meles,meles,Bucky
+88,Mole,Recovering,0.11,9,79,Null,Europe,72,Talpa,europaea,Molkins
+89,Mouse,Recovering,0.02,1,80,Null,Asia,73,Mus,musculus,Mousbean
+90,Rat,Recovering,0.5,9,81,Null,Asia,74,Rattus,norvegicus,Ratboo
+91,Chipmunk,Under Treatment,0.1,1,82,Null,North America,75,Tamias,striatus,Chipmunkbug
+92,Skunk,Healthy,6.0,9,83,Null,North America,76,Mephitis,mephitis,Skunkpuff
+93,Coyote,Under Treatment,20.0,1,84,Null,North America,4,Canis,latrans,Coyotbop
+94,Opossum,Healthy,6.0,9,85,Null,North America,77,Didelphis,virginiana,Opossumpie
+95,Hare,Under Treatment,5.0,1,86,Null,Europe,78,Lepus,europaeus,Harito
+96,Pangolin,Under Treatment,15.0,9,87,Null,Africa,79,Manis,spp.,Pangolinster
+97,Okapi,Under Treatment,250.0,1,88,Null,Africa,80,Okapia,johnstoni,Okapiie
+98,Wolverine,Recovering,20.0,9,89,Null,North America,81,Gulo,gulo,Wolvy
+99,Aardvark,Recovering,60.0,1,90,Null,Africa,82,Orycteropus,afer,Aardvarko
+100,Muskox,Healthy,300.0,9,91,Null,North America,83,Ovibos,moschatus,Muskoxkins
+101,Northern Flying Squirrel,Under Treatment,0.15,1,92,Null,North America,84,Glaucomys,sabrinus,Acorn
+102,Spectacled Caiman,Under Treatment,40.0,3,93,Null,South America,85,Caiman,crocodilus,Caimanboo
+103,American Bullfrog,Recovering,0.5,3,94,Null,North America,86,Lithobates,catesbeianus,Bullfrogbug
+104,Red-Eyed Tree Frog,Healthy,0.015,3,95,Null,North America,87,Agalychnis,callidryas,Freddy
+105,Cane Toad,Healthy,1.0,3,96,Null,North America,88,Rhinella,marina,Toadbop
+106,Fire Salamander,Recovering,0.04,3,97,Null,Europe,89,Salamandra,salamandra,Salampie
+107,Tiger Salamander,Under Treatment,0.13,3,98,Null,North America,17,Ambystoma,tigrinum,Salamito
+108,Goliath Frog,Under Treatment,3.3,3,99,Null,Africa,90,Conraua,goliath,Jumpy
+109,Glass Frog,Recovering,0.005,3,Null,Null,North America,Null,Null,valerioi,Hoppy
+110,Wood Frog,Healthy,0.008,3,100,Null,North America,86,Lithobates,sylvaticus,Freddy
+111,Hellbender,Under Treatment,1.5,3,101,Null,North America,91,Cryptobranchus,alleganiensis,Hellbo
+112,Eastern Newt,Recovering,0.01,3,102,Null,North America,92,Notophthalmus,viridescens,Newtkins
+113,Common Toad,Under Treatment,0.05,3,103,Null,Europe,93,Bufo,bufo,Toadbean
+114,Gray Tree Frog,Recovering,0.008,3,104,Null,North America,94,Dryophytes,versicolor,Jumpy
+115,Pacman Frog,Recovering,0.3,3,105,Null,South America,95,Ceratophrys,ornata,Hoppy
+116,African Clawed Frog,Recovering,0.06,3,106,Null,Africa,96,Xenopus,laevis,Freddy
+117,Oriental Fire-bellied Toad,Under Treatment,0.04,3,107,Null,Asia,97,Bombina,orientalis,Toadbop
+118,Spotted Salamander,Recovering,0.013,3,108,Null,North America,17,Ambystoma,maculatum,Salampie
+119,Tomato Frog,Recovering,0.06,3,109,Null,Africa,98,Dyscophus,antongilii,Freddy
+120,Caecilian,Recovering,0.1,3,Null,Null,Africa,Null,Null,Null,Caecister
+121,Ostrich,Recovering,130.0,2,110,Null,Africa,99,Struthio,camelus,Ostrichie
+122,Ruby-throated Hummingbird,Recovering,0.003,2,Null,Null,North America,Null,Null,colubris,Hummiy
+123,African Grey Parrot,Healthy,0.4,2,111,Null,Africa,100,Psittacus,erithacus,Peaches
+124,Snowy Owl,Recovering,2.0,2,112,Null,North America,101,Bubo,scandiacus,Hootie
+125,Toco Toucan,Recovering,0.6,2,113,Null,South America,102,Ramphastos,toco,Toucanbean
+126,Atlantic Puffin,Under Treatment,0.4,2,114,Null,North America,103,Fratercula,arctica,Puffinboo
+127,Common Kingfisher,Healthy,0.04,2,Null,Null,Europe,Null,Null,atthis,Kingfbug
+128,Red-tailed Hawk,Recovering,1.2,2,115,Null,North America,104,Buteo,jamaicensis,Hawkpuff
+129,Golden Eagle,Under Treatment,4.5,2,116,Null,North America,105,Aquila,chrysaetos,Buddy
+130,Budgerigar,Under Treatment,0.035,2,117,Null,Oceania,106,Melopsittacus,undulatus,Budgpie
+131,Cockatiel,Recovering,0.09,2,118,Null,Oceania,107,Nymphicus,hollandicus,Cockaito
+132,Great Horned Owl,Under Treatment,1.4,2,119,Null,North America,101,Bubo,virginianus,Whoo
+133,Peregrine Falcon,Recovering,0.9,2,120,Null,North America,108,Falco,peregrinus,Falconie
+134,Common Raven,Healthy,1.2,2,121,Null,North America,109,Corvus,corax,Raveny
+135,Northern Cardinal,Recovering,0.045,2,122,Null,North America,110,Cardinalis,cardinalis,Cardinalo
+136,Blue Jay,Healthy,0.085,2,123,Null,North America,111,Cyanocitta,cristata,Jakins
+137,American Robin,Under Treatment,0.077,2,124,Null,North America,112,Turdus,migratorius,Robinbean
+138,Mallard,Recovering,1.1,2,125,Null,North America,113,Anas,platyrhynchos,Mallardboo
+139,Ibis,Recovering,1.5,2,Null,Null,Africa,Null,Null,aethiopicus,Ibisbug
+140,Quail,Healthy,0.1,2,126,Null,Europe,114,Coturnix,coturnix,Quailpuff
+141,Vulture,Under Treatment,8.0,2,Null,Null,Africa,Null,Null,fulvus,Vulturbop
+142,Kiwi,Under Treatment,2.5,2,127,Null,Oceania,115,Apteryx,australis,Kiwipie
+143,Northern Mockingbird,Under Treatment,0.05,2,128,Null,North America,116,Mimus,polyglottos,Mockiito
+144,European Robin,Recovering,0.02,2,129,Null,Europe,117,Erithacus,rubecula,Robinster
+145,Magpie,Under Treatment,0.23,2,130,Null,Europe,118,Pica,pica,Magpiie
+146,Blackbird,Healthy,0.1,2,131,Null,Europe,112,Turdus,merula,Blacky
+147,Crow,Under Treatment,0.5,2,132,Null,North America,109,Corvus,brachyrhynchos,Crowo
+148,Pigeon,Under Treatment,0.4,2,133,Null,Europe,119,Columba,livia,Pigeonkins
+149,Swan,Recovering,12.0,2,134,Null,Europe,120,Cygnus,olor,Pearl
+150,Goldfish,Under Treatment,0.3,6,135,Null,Asia,121,Carassius,auratus,Goldfishboo
+151,Betta Fish,Under Treatment,0.002,6,136,Null,Asia,122,Betta,splendens,Fishbug
+152,Atlantic Salmon,Recovering,4.5,6,137,Null,North America,123,Salmo,salar,Salmonpuff
+153,Manta Ray,Healthy,1400.0,6,138,Null,Oceans,124,Mobula,birostris,Rabop
+154,Whale Shark,Healthy,19000.0,6,139,Null,Oceans,125,Rhincodon,typus,Finley
+155,Pufferfish,Healthy,1.2,6,Null,Null,Oceans,Null,Null,Null,Puffito
+156,Anglerfish,Recovering,25.0,6,Null,Null,Oceans,Null,Null,Null,Anglster
+157,Blue Tang,Healthy,0.6,6,140,Null,Oceans,126,Paracanthurus,hepatus,Tangie
+158,Hammerhead Shark,Under Treatment,230.0,6,Null,Null,Oceans,127,Sphyrna,Null,Sharky
+159,Atlantic Bluefin Tuna,Healthy,450.0,6,141,Null,Oceans,128,Thunnus,thynnus,Tunao
+160,Swordfish,Recovering,450.0,6,142,Null,Oceans,129,Xiphias,gladius,Swordkins
+161,Red-bellied Piranha,Under Treatment,1.5,6,143,Null,South America,130,Pygocentrus,nattereri,Piranhabean
+162,Koi,Recovering,5.0,6,144,Null,Asia,131,Cyprinus,rubrofuscus,Koiboo
+163,Guppy,Healthy,0.0002,6,145,Null,South America,132,Poecilia,reticulata,Guppbug
+164,Moray Eel,Under Treatment,15.0,6,Null,Null,Oceans,Null,Null,Null,Eelpuff
+165,Stingray,Healthy,30.0,6,Null,Null,Oceans,Null,Null,Null,Stingrabop
+166,Tiger Shark,Recovering,600.0,6,146,Null,Oceans,133,Galeocerdo,cuvier,Finley
+167,Bull Shark,Recovering,130.0,6,147,Null,Oceans,134,Carcharhinus,leucas,Sharky
+168,Electric Eel,Healthy,20.0,6,148,Null,South America,135,Electrophorus,electricus,Eelster
+169,X-ray Tetra,Healthy,0.0008,6,149,Null,South America,136,Pristella,maxillaris,Tetraie
+170,Blobfish,Recovering,2.0,6,150,Null,Oceans,137,Psychrolutes,marcidus,Blobfishy
+171,European Eel,Under Treatment,2.5,6,151,Null,Europe,138,Anguilla,anguilla,Eelo
+172,Great White Shark,Recovering,1100.0,6,152,Null,Oceans,139,Carcharodon,carcharias,Finley
+173,Ladybug,Healthy,2e-05,3,Null,Null,Africa,Null,Null,septempunctata,Ladybugbean
+174,Ant,Under Treatment,5e-06,3,Null,Null,Africa,Null,Null,Null,Antboo
+175,Praying Mantis,Recovering,0.005,3,Null,Null,Africa,Null,Null,religiosa,Mantisbug
+176,Dragonfly,Under Treatment,0.001,3,Null,Null,Africa,Null,Null,Null,Dragopuff
+177,Grasshopper,Under Treatment,0.0003,3,Null,Null,Africa,Null,Null,Null,Grassbop
+178,Firefly,Healthy,3e-05,3,Null,Null,Africa,Null,Null,Null,Fireflpie
+179,Mosquito,Under Treatment,2.5e-06,3,Null,Null,Africa,Null,Null,Null,Mosquitoito
+180,Rhinoceros Beetle,Under Treatment,0.03,3,Null,Null,Africa,Null,Null,Null,Beetlster
+181,Cockroach,Recovering,0.0008,3,Null,Null,Africa,Null,Null,Null,Cockrie
+182,Cricket,Healthy,0.0005,3,Null,Null,Africa,Null,Null,Null,Crickety
+183,Bumblebee,Healthy,0.0003,3,153,Null,Europe,140,Bombus,terrestris,Bumblo
+184,Wasp,Healthy,0.0001,3,154,Null,Europe,141,Vespula,vulgaris,Waspkins
+185,Asian Giant Hornet,Healthy,0.001,3,155,Null,Asia,142,Vespa,mandarinia,Hornetbean
+186,Termite,Under Treatment,1e-05,3,Null,Null,Africa,Null,Null,Null,Termitboo
+187,Stag Beetle,Healthy,0.005,3,156,Null,Europe,143,Lucanus,cervus,Beetlbug
+188,Dung Beetle,Under Treatment,0.003,3,157,Null,Africa,144,Scarabaeus,sacer,Beetlpuff
+189,Cicada,Under Treatment,0.002,3,Null,Null,Africa,Null,Null,Null,Cicadabop
+190,Housefly,Under Treatment,2e-05,3,158,Null,Africa,145,Musca,domestica,Houseflpie
+191,Flea,Healthy,5e-07,3,Null,Null,Africa,Null,Null,Null,Fleaito
+192,Luna Moth,Healthy,0.002,3,159,Null,North America,146,Actias,luna,Mothster
+193,Yellowjacket,Healthy,4e-05,3,Null,Null,North America,Null,Null,vulgaris,Yelloie
+194,Orchid Mantis,Under Treatment,0.003,3,160,Null,Asia,147,Hymenopus,coronatus,Mantisy
+195,Starfish,Under Treatment,0.5,6,Null,Null,Oceans,Null,Null,Null,Starfisho
+196,American Lobster,Healthy,2.0,6,161,Null,Oceans,148,Homarus,americanus,Lobsterkins
+197,Hermit Crab,Healthy,0.1,6,Null,Null,Oceans,Null,Null,Null,Crabbean
+198,Garden Snail,Under Treatment,0.012,3,Null,Null,Europe,Null,Null,aspersum,Snailboo
+199,Emperor Scorpion,Healthy,0.03,3,Null,Null,Africa,Null,Null,imperator,Scorpionbug
+200,Sea Urchin,Recovering,0.1,6,Null,Null,Oceans,Null,Null,Null,Urchinpuff
+201,Earthworm,Recovering,0.005,3,Null,Null,Europe,149,Lumbricus,Null,Earthbop
+202,Giant Squid,Under Treatment,275.0,6,Null,Null,Oceans,Null,Null,dux,Squidpie
+203,Giant Clam,Under Treatment,200.0,6,162,Null,Oceans,150,Tridacna,gigas,Clamito
+204,Cuttlefish,Healthy,2.0,6,163,Null,Oceans,151,Sepia,officinalis,Cuttlster
+205,Chambered Nautilus,Healthy,1.3,6,164,Null,Oceans,152,Nautilus,pompilius,Nautilusie
+206,Blue Crab,Recovering,0.45,6,165,Null,Oceans,153,Callinectes,sapidus,Craby
+207,Peacock Mantis Shrimp,Recovering,0.06,6,166,Null,Oceans,154,Odontodactylus,scyllarus,Shrimpo
+208,Atlantic Horseshoe Crab,Recovering,2.0,6,167,Null,Oceans,155,Limulus,polyphemus,Crabkins
+209,Centipede,Under Treatment,0.01,3,Null,Null,Africa,Null,Null,Null,Centibean
+210,Millipede,Healthy,0.02,3,Null,Null,Africa,Null,Null,Null,Milliboo
+211,Black Widow Spider,Healthy,0.001,3,168,Null,North America,156,Latrodectus,mactans,Spiderbug
+212,Jumping Spider,Healthy,0.0005,3,Null,Null,Africa,Null,Null,Null,Spiderpuff
+213,Coral,Recovering,1.0,6,Null,Null,Oceans,Null,Null,Null,Coralbop
+214,Coconut Crab,Under Treatment,4.0,6,169,Null,Asia,157,Birgus,latro,Crabpie
+215,Sea Bunny,Recovering,0.001,6,170,Null,Asia,158,Jorunna,parva,Bunnito
+216,Giant House Spider,Recovering,0.001,3,171,Null,Europe,159,Eratigena,atrica,Spiderster
+217,Green Iguana,Recovering,5.0,3,172,Null,North America,160,Iguana,iguana,Iguanaie
+218,Leopard Gecko,Healthy,0.06,3,173,Null,Asia,161,Eublepharis,macularius,Geckoy
+219,Western Diamondback Rattlesnake,Healthy,1.8,3,174,Null,North America,162,Crotalus,atrox,Rattlo
+220,Galápagos Tortoise,Under Treatment,250.0,3,175,Null,South America,163,Chelonoidis,niger,Tortoiskins
+221,Green Anaconda,Recovering,70.0,3,176,Null,South America,164,Eunectes,murinus,Anacondabean
+222,Boa Constrictor,Healthy,15.0,3,177,Null,North America,165,Boa,constrictor,Constboo
+223,Gila Monster,Recovering,0.7,3,178,Null,North America,166,Heloderma,suspectum,Monsterbug
+224,Nile Crocodile,Recovering,410.0,3,179,Null,Africa,13,Crocodylus,niloticus,Snapper
+225,Corn Snake,Under Treatment,0.9,3,180,Null,North America,167,Pantherophis,guttatus,Noodle
+226,Gharial,Recovering,250.0,3,181,Null,Asia,168,Gavialis,gangeticus,Gharialpie
+227,Frilled Lizard,Healthy,0.6,3,182,Null,Oceania,169,Chlamydosaurus,kingii,Lizardito
+228,Snapping Turtle,Under Treatment,14.0,3,183,Null,North America,170,Chelydra,serpentina,Speedy
+229,Garter Snake,Recovering,0.15,3,184,Null,North America,171,Thamnophis,sirtalis,Sassy
+230,Asian Water Monitor,Healthy,20.0,3,185,Null,Asia,15,Varanus,salvator,Monitory
+231,Adder,Healthy,0.1,3,186,Null,Europe,172,Vipera,berus,Addero
+232,African Wild Dog,Recovering,25.0,9,187,Null,Africa,173,Lycaon,pictus,Buddy
+233,Wildebeest,Recovering,250.0,1,188,Null,Africa,174,Connochaetes,taurinus,Wildbean
+234,Springbok,Recovering,40.0,9,189,Null,Africa,175,Antidorcas,marsupialis,Sprinboo
+235,Thomson's Gazelle,Healthy,25.0,1,190,Null,Africa,176,Eudorcas,thomsonii,Gazellbug
+236,Water Buffalo,Under Treatment,700.0,9,191,Null,Africa,177,Bubalus,bubalis,Buffalopuff
+237,Ferret,Recovering,1.5,1,192,Null,Africa,63,Mustela,putorius,Ferretbop
+238,American Mink,Under Treatment,1.5,9,193,Null,Africa,178,Neogale,vison,Minkpie
+239,Stoat,Recovering,0.3,1,194,Null,Asia,63,Mustela,erminea,Stoatito
+240,Brown Lemming,Recovering,0.08,9,195,Null,Asia,179,Lemmus,lemmus,Lemmingster
+241,Common Shrew,Healthy,0.01,1,196,Null,Europe,180,Sorex,araneus,Shrewie
+242,Banded Mongoose,Healthy,2.0,9,197,Null,Africa,181,Mungos,mungo,Mongoosy
+243,Aye-aye,Healthy,3.0,1,198,Null,Africa,182,Daubentonia,madagascariensis,Ayo
+244,Philippine Tarsier,Healthy,0.15,9,199,Null,Asia,183,Carlito,syrichta,Tarsierkins
+245,White-handed Gibbon,Under Treatment,7.0,1,200,Null,Asia,184,Hylobates,lar,Gibbonbean
+246,Olive Baboon,Recovering,30.0,9,201,Null,Africa,185,Papio,anubis,Baboonboo
+247,Mandrill,Recovering,35.0,1,202,Null,Africa,186,Mandrillus,sphinx,Mandrillbug
+248,Proboscis Monkey,Recovering,20.0,9,203,Null,Asia,187,Nasalis,larvatus,Munchkin
+249,Howler Monkey,Under Treatment,8.0,1,204,Null,North America,188,Alouatta,spp.,Coco
+250,Capuchin Monkey,Healthy,4.0,9,205,Null,North America,189,Cebus,capucinus,Momo
+251,Black-tailed Prairie Dog,Under Treatment,1.5,1,206,Null,North America,190,Cynomys,ludovicianus,Biscuit
+252,Groundhog,Under Treatment,5.0,9,207,Null,North America,191,Marmota,monax,Grounster
+253,Pine Marten,Under Treatment,1.5,1,208,Null,Asia,192,Martes,martes,Martenie
+254,Northern Elephant Seal,Under Treatment,900.0,9,209,Null,North America,193,Mirounga,angustirostris,Puddles
+255,Grey Seal,Recovering,230.0,1,210,Null,Europe,194,Halichoerus,grypus,Sammy
+256,Leopard Seal,Recovering,450.0,9,211,Null,Antarctica,195,Hydrurga,leptonyx,Sealy
+257,Beluga Whale,Healthy,1400.0,1,212,Null,Asia,196,Delphinapterus,leucas,Blue
+258,Emu,Under Treatment,40.0,2,213,Null,Oceania,197,Dromaius,novaehollandiae,Emuboo
+259,Southern Cassowary,Under Treatment,60.0,2,214,Null,Oceania,198,Casuarius,casuarius,Cassobug
+260,Brown Pelican,Healthy,4.0,2,215,Null,North America,199,Pelecanus,occidentalis,Pelicanpuff
+261,White Stork,Under Treatment,4.0,2,216,Null,Africa,200,Ciconia,ciconia,Storkbop
+262,Sandhill Crane,Under Treatment,5.0,2,217,Null,North America,201,Antigone,canadensis,Cranpie
+263,Grey Heron,Recovering,1.5,2,218,Null,Africa,202,Ardea,cinerea,Heronito
+264,Great Spotted Woodpecker,Under Treatment,0.1,2,219,Null,Africa,203,Dendrocopos,major,Woodpster
+265,Chicken,Healthy,2.5,2,220,Null,Africa,204,Gallus,gallus,Nugget
+266,Wild Turkey,Healthy,8.0,2,221,Null,North America,205,Meleagris,gallopavo,Turkey
+267,Canada Goose,Recovering,5.0,2,222,Null,North America,206,Branta,canadensis, honk
+268,Domestic Sheep,Healthy,80.0,9,223,Null,Africa,58,Ovis,aries,Woolly
+269,Domestic Goat,Recovering,50.0,1,224,Null,Africa,55,Capra,hircus,Gigi
+270,Domestic Pig,Recovering,100.0,9,225,Null,Africa,207,Sus,scrofa,Oinkers
+271,Wandering Albatross,Under Treatment,10.0,2,226,Null,Antarctica,208,Diomedea,exulans,Albatbug
+272,Thresher Shark,Recovering,200.0,6,227,Null,Africa,209,Alopias,vulpinus,Sharky
+273,Nurse Shark,Recovering,100.0,6,228,Null,Africa,210,Ginglymostoma,cirratum,Mako
+274,Sand Tiger Shark,Under Treatment,150.0,6,229,Null,Africa,211,Carcharias,taurus,Finley
+275,Ocean Sunfish,Recovering,1000.0,6,230,Null,Africa,212,Mola,mola,Sunfishito
+276,Loggerhead Sea Turtle,Under Treatment,150.0,3,231,Null,Africa,213,Caretta,caretta,Speedy
+277,Leatherback Sea Turtle,Recovering,400.0,3,232,Null,Africa,214,Dermochelys,coriacea,Shelly
+278,Hawksbill Sea Turtle,Under Treatment,80.0,3,233,Null,Africa,215,Eretmochelys,imbricata,Tuck
+279,Eastern Box Turtle,Recovering,0.5,3,234,Null,North America,216,Terrapene,carolina,Speedy
+280,Painted Turtle,Under Treatment,0.3,3,235,Null,North America,217,Chrysemys,picta,Shelly
+281,Brown Bear,Under Treatment,350.0,1,31,Null,North America,9,Ursus,arctos,Bobo
+282,American Black Bear,Under Treatment,150.0,9,236,Null,North America,9,Ursus,americanus,Berri
+283,Elk,Recovering,320.0,1,237,Null,North America,218,Cervus,canadensis,Elkbug
+284,Walrus,Recovering,1200.0,9,238,Null,North America,219,Odobenus,rosmarus,Walruspuff
+285,Eurasian Lynx,Recovering,25.0,1,239,Null,Europe,220,Lynx,lynx,Lynxbop
+286,Bobcat,Under Treatment,10.0,9,240,Null,North America,220,Lynx,rufus,Bobcatpie
+287,Donkey,Healthy,180.0,1,241,Null,Africa,26,Equus,asinus,Donkeito
+288,Llama,Under Treatment,130.0,9,242,Null,South America,221,Lama,glama,Llamaster
+289,Alpaca,Healthy,70.0,1,243,Null,South America,222,Vicugna,pacos,Alpacaie
+290,Hamster,Recovering,0.15,9,244,Null,Asia,223,Mesocricetus,auratus,Hamstery
+291,Guinea Pig,Recovering,1.0,1,245,Null,South America,224,Cavia,porcellus,Oinkers
+292,Chinchilla,Healthy,0.5,9,246,Null,South America,225,Chinchilla,lanigera,Chinckins
+293,Nine-Banded Armadillo,Under Treatment,6.0,3,247,Null,North America,226,Dasypus,novemcinctus,Dillo
+294,North American Beaver,Healthy,25.0,1,248,Null,North America,227,Castor,canadensis,Damian
+295,Black Mamba,Under Treatment,1.6,3,249,Null,Africa,228,Dendroaspis,polylepis,Mambabug
+296,Clouded Leopard,Healthy,18.0,9,250,Null,Asia,229,Neofelis,nebulosa,Spotty
+297,Asian Elephant,Healthy,4000.0,1,251,Null,Asia,230,Elephas,maximus,Peanut
+298,Dingo,Recovering,17.0,9,28,Null,Oceania,4,Canis,familiaris,Dingopie
+299,Warthog,Healthy,80.0,1,252,Null,Africa,231,Phacochoerus,africanus,Warthogito
+300,Wild Boar,Healthy,90.0,9,225,Null,Africa,207,Sus,scrofa,Boarster
+301,Sun Bear,Recovering,45.0,1,253,Null,Asia,232,Helarctos,malayanus,Teddy
+302,Sloth Bear,Under Treatment,90.0,9,254,Null,Asia,233,Melursus,ursinus,Bobo
+303,Spectacled Bear,Healthy,100.0,1,255,Null,South America,234,Tremarctos,ornatus,Berri
+304,Red Deer,Under Treatment,180.0,9,256,Null,Africa,218,Cervus,elaphus,Daisy
+305,Mule Deer,Under Treatment,90.0,1,257,Null,North America,30,Odocoileus,hemionus,Bambi
+306,Caracal,Recovering,14.0,9,258,Null,Africa,235,Caracal,caracal,Caracalboo
+307,Golden Jackal,Healthy,11.0,1,259,Null,Africa,4,Canis,aureus,Jackalbug
+308,Dugong,Healthy,300.0,9,260,Null,Africa,236,Dugong,dugon,Dugongpuff
+309,Bonobo,Healthy,40.0,1,261,Null,Africa,34,Pan,paniscus,Bonobobop
+310,Black Rhinoceros,Recovering,1100.0,9,262,Null,Africa,237,Diceros,bicornis,Rocky
+311,White Rhinoceros,Under Treatment,2200.0,1,263,Null,Africa,238,Ceratotherium,simum,Rino
+312,Sperm Whale,Recovering,40000.0,9,264,Null,Africa,239,Physeter,macrocephalus,Moby
+313,Fin Whale,Under Treatment,50000.0,1,265,Null,Africa,11,Balaenoptera,physalus,Whaley
+314,Minke Whale,Healthy,7000.0,9,266,Null,Africa,11,Balaenoptera,acutorostrata,Blue
+315,Channel Catfish,Recovering,8.0,6,267,Null,North America,240,Ictalurus,punctatus,Catfisho
+316,Rainbow Trout,Under Treatment,3.0,6,268,Null,Asia,241,Oncorhynchus,mykiss,Troutkins
+317,Sulphur-crested Cockatoo,Recovering,0.85,2,269,Null,Oceania,242,Cacatua,galerita,Cockatoobean
+318,Rhinoceros Hornbill,Under Treatment,2.5,2,270,Null,Asia,243,Buceros,rhinoceros,Hornbillboo
+319,Cow,Under Treatment,700.0,1,271,Null,Africa,62,Bos,taurus,MooMoo
+320,Reindeer,Under Treatment,120.0,9,272,Null,Asia,244,Rangifer,tarandus,Reindeerpuff
+321,Ocelot,Healthy,12.0,1,273,Null,North America,245,Leopardus,pardalis,Ocelotbop
+322,Serval,Healthy,12.0,9,274,Null,Africa,246,Leptailurus,serval,Servalpie
+323,North American Porcupine,Recovering,9.0,1,275,Null,North America,247,Erethizon,dorsatum,Porcuito
+324,Malayan Tapir,Recovering,250.0,9,276,Null,Asia,248,Tapirus,indicus,Tapirster
+325,Giant Anteater,Healthy,40.0,1,277,Null,North America,249,Myrmecophaga,tridactyla,Annie
+326,Muskrat,Healthy,1.2,9,278,Null,Asia,250,Ondatra,zibethicus,Muskraty
+327,Mountain Gorilla,Healthy,180.0,1,279,Null,Africa,19,Gorilla,beringei,Koko
+328,Javan Rhino,Under Treatment,1500.0,9,280,Null,Asia,251,Rhinoceros,sondaicus,Rocky
+329,Largemouth Bass,Under Treatment,2.0,6,281,Null,Africa,252,Micropterus,salmoides,Bassbean
+330,Atlantic Cod,Under Treatment,5.0,6,282,Null,Europe,253,Gadus,morhua,Codboo
+331,Peach-faced Lovebird,Under Treatment,0.05,2,283,Null,Africa,254,Agapornis,roseicollis,Lovebirdbug
+332,Canary,Healthy,0.02,2,284,Null,Africa,255,Serinus,canaria,Canarpuff
+333,Common Pheasant,Healthy,1.2,2,285,Null,Asia,256,Phasianus,colchicus,Pheasantbop
+334,Rooster,Under Treatment,2.5,2,220,Null,Africa,204,Gallus,gallus,Rocky
+335,Bed Bug,Recovering,6e-06,3,286,Null,Africa,257,Cimex,lectularius,Bugito
+336,Blacklegged Tick,Under Treatment,3e-06,3,287,Null,North America,258,Ixodes,scapularis,Tickster
+337,Brown Recluse Spider,Recovering,0.001,3,288,Null,North America,259,Loxosceles,reclusa,Spiderie
+338,Tasmanian Devil,Recovering,10.0,1,289,Null,Oceania,260,Sarcophilus,harrisii,Devily
+339,Osprey,Under Treatment,1.6,2,290,Null,North America,261,Pandion,haliaetus,Ospreo
+340,Short-beaked Echidna,Under Treatment,5.0,9,291,Null,Oceania,262,Tachyglossus,aculeatus,Echidnakins
+341,Sugar Glider,Recovering,0.12,1,292,Null,Oceania,263,Petaurus,breviceps,Gliderbean
+342,Tuatara,Healthy,1.0,3,293,Null,Oceania,264,Sphenodon,punctatus,Tuataraboo
+343,Shoebill,Healthy,5.5,2,294,Null,Africa,265,Balaeniceps,rex,Shoebillbug
+344,Secretary Bird,Healthy,4.0,2,295,Null,Africa,266,Sagittarius,serpentarius,Birdpuff
+345,Betta,Recovering,0.003,6,136,Null,Asia,122,Betta,splendens,Bettabop
+346,Great Barracuda,Recovering,23.0,6,296,Null,North America,267,Sphyraena,barracuda,Barrapie
+347,Scarlet Macaw,Healthy,1.0,2,297,Null,North America,268,Ara,macao,Macawito
+348,Common Kestrel,Recovering,0.2,2,298,Null,Europe,108,Falco,tinnunculus,Kestrelster
+349,Copperhead,Recovering,0.3,3,299,Null,North America,269,Agkistrodon,contortrix,Coppie
+350,Sidewinder,Recovering,0.15,3,300,Null,North America,162,Crotalus,cerastes,Sidewy
+351,Eastern Coral Snake,Under Treatment,0.1,3,301,Null,North America,270,Micrurus,fulvius,Noodle
+352,Nile Monitor,Healthy,15.0,3,302,Null,Africa,15,Varanus,niloticus,Monitorkins
+353,Blue-tongued Skink,Recovering,0.5,3,303,Null,Oceania,271,Tiliqua,scincoides,Skinkbean
+354,Smooth Newt,Recovering,0.003,3,304,Null,Europe,272,Lissotriton,vulgaris,Newtboo
+355,Black Widow,Recovering,0.001,3,168,Null,North America,156,Latrodectus,mactans,Widowbug
+356,Leafcutter Ant,Healthy,5e-05,3,305,Null,North America,273,Atta,cephalotes,Antpuff
+357,Barn Swallow,Healthy,0.02,2,306,Null,North America,274,Hirundo,rustica,Swallowbop
+358,Nightingale,Under Treatment,0.02,2,307,Null,Europe,275,Luscinia,megarhynchos,Nightpie
+359,Pronghorn,Under Treatment,50.0,9,308,Null,North America,276,Antilocapra,americana,Prongito
+360,Bighorn Sheep,Recovering,100.0,1,309,Null,North America,58,Ovis,canadensis,Dolly
+361,Kakapo,Healthy,3.0,2,310,Null,Oceania,277,Strigops,habroptilus,Kakapoie
+362,Kea,Healthy,0.9,2,311,Null,Oceania,278,Nestor,notabilis,Keay
+363,Fossa,Under Treatment,8.0,9,312,Null,Africa,279,Cryptoprocta,ferox,Fossao
+364,Numbat,Recovering,0.5,1,313,Null,Oceania,280,Myrmecobius,fasciatus,Numbatkins
+365,Greater Bilby,Recovering,2.0,9,314,Null,Oceania,281,Macrotis,lagotis,Bilbbean
+366,Spotted-tailed Quoll,Under Treatment,4.0,1,315,Null,Oceania,282,Dasyurus,maculatus,Quollboo
+367,Whooping Crane,Under Treatment,7.0,2,316,Null,North America,283,Grus,americana,Cranbug
+368,California Condor,Recovering,10.0,2,317,Null,North America,284,Gymnogyps,californianus,Condorpuff
+369,Andean Condor,Healthy,12.0,2,318,Null,South America,285,Vultur,gryphus,Condorbop
+370,Northern Goshawk,Recovering,1.2,2,319,Null,North America,286,Astur,gentilis,Goshawkpie
+371,Thorny Devil,Healthy,0.05,3,320,Null,Oceania,287,Moloch,horridus,Devilito
+372,Inland Taipan,Healthy,1.5,3,321,Null,Oceania,288,Oxyuranus,microlepidotus,Taipanster
+373,Puff Adder,Recovering,6.0,3,322,Null,Africa,289,Bitis,arietans,Adderie
+374,Reticulated Python,Healthy,75.0,3,323,Null,Asia,290,Malayopython,reticulatus,Pythony
+375,Olm,Healthy,0.02,3,324,Null,Europe,291,Proteus,anguinus,Olmo
+376,Coelacanth,Healthy,80.0,6,325,Null,Africa,292,Latimeria,chalumnae,Coelakins
+377,Largetooth Sawfish,Healthy,350.0,6,326,Null,North America,293,Pristis,pristis,Sawfishbean
+378,Hyacinth Macaw,Recovering,1.5,2,327,Null,South America,294,Anodorhynchus,hyacinthinus,Macawboo
+379,Eastern Diamondback Rattlesnake,Healthy,5.0,3,328,Null,North America,162,Crotalus,adamanteus,Rattlbug
+380,Chuckwalla,Healthy,0.9,3,329,Null,North America,295,Sauromalus,ater,Chuckpuff
+381,Green Anole,Recovering,0.005,3,330,Null,North America,296,Anolis,carolinensis,Anolbop
+382,Army Ant,Under Treatment,3e-05,3,331,Null,North America,297,Eciton,burchellii,Antpie
+383,Indian Stick Insect,Healthy,0.003,3,332,Null,Asia,298,Carausius,morosus,Insectito
+384,House Sparrow,Recovering,0.03,2,333,Null,Europe,299,Passer,domesticus,Sparrowster
+385,American Goldfinch,Healthy,0.013,2,334,Null,North America,300,Spinus,tristis,Goldfie
+386,Blue Tit,Healthy,0.011,2,335,Null,Europe,301,Cyanistes,caeruleus,Tity
+387,Great Tit,Recovering,0.018,2,336,Null,Europe,302,Parus,major,Tito
+388,Common Loon,Recovering,4.0,2,337,Null,North America,303,Gavia,immer,Loonkins
+389,Blue-footed Booby,Under Treatment,1.5,2,338,Null,North America,304,Sula,nebouxii,Boobbean
+390,Magnificent Frigatebird,Healthy,1.5,2,339,Null,North America,305,Fregata,magnificens,Frigaboo
+391,Mountain Goat,Recovering,80.0,9,340,Null,North America,306,Oreamnos,americanus,Billy
+392,Snowshoe Hare,Healthy,1.5,1,341,Null,North America,78,Lepus,americanus,Harpuff
+393,Fisher,Under Treatment,4.0,9,342,Null,North America,307,Pekania,pennanti,Fisherbop
+394,Vicuña,Healthy,50.0,1,343,Null,South America,222,Vicugna,vicugna,Apie
+395,Guanaco,Recovering,100.0,9,344,Null,South America,221,Lama,guanicoe,Guanacoito
+396,Saiga Antelope,Under Treatment,40.0,1,345,Null,Asia,308,Saiga,tatarica,Antelopster
+397,Aardwolf,Under Treatment,10.0,9,346,Null,Africa,309,Proteles,cristata,Aardwolfie
+398,Bat-eared Fox,Under Treatment,4.0,1,347,Null,Africa,310,Otocyon,megalotis,Fenn
+399,Striped Hyena,Healthy,40.0,9,348,Null,Africa,311,Hyaena,hyaena,Hyenao
+400,Nilgai,Under Treatment,250.0,1,349,Null,Asia,312,Boselaphus,tragocamelus,Nilgaikins
+401,Blackbuck,Recovering,40.0,9,350,Null,Asia,313,Antilope,cervicapra,Blackbean
+402,Kirk's Dik-dik,Under Treatment,5.0,1,351,Null,Africa,314,Madoqua,kirkii,Dikboo
+403,South Island Takahe,Under Treatment,3.0,2,352,Null,Oceania,315,Porphyrio,hochstetteri,Takahbug
+404,Superb Lyrebird,Healthy,1.0,2,353,Null,Oceania,316,Menura,novaehollandiae,Lyrebirdpuff
+405,Green Basilisk,Recovering,0.2,3,354,Null,North America,317,Basiliscus,plumifrons,Basiliskbop
+406,Gaboon Viper,Recovering,8.0,3,355,Null,Africa,289,Bitis,gabonica,Viperpie
+407,Boomslang,Recovering,0.5,3,356,Null,Africa,318,Dispholidus,typus,Boomsito
+408,Common Garter Snake,Healthy,0.15,3,184,Null,North America,171,Thamnophis,sirtalis,Noodle
+409,Crested Gecko,Under Treatment,0.04,3,357,Null,Oceania,319,Correlophus,ciliatus,Geckoie
+410,Veiled Chameleon,Recovering,0.15,3,358,Null,Asia,320,Chamaeleo,calyptratus,Chamy
+411,Chinese Giant Salamander,Under Treatment,25.0,3,359,Null,Asia,321,Andrias,davidianus,Salamo
+412,Mudpuppy,Healthy,0.15,3,360,Null,North America,322,Necturus,maculosus,Mudpuppkins
+413,Basking Shark,Under Treatment,4000.0,6,361,Null,North America,323,Cetorhinus,maximus,Sharky
+414,Goblin Shark,Under Treatment,200.0,6,362,Null,Asia,324,Mitsukurina,owstoni,Mako
+415,Leafy Seadragon,Healthy,0.3,6,363,Null,Oceania,325,Phycodurus,eques,Seadrbug
+416,Weedy Seadragon,Under Treatment,0.15,6,364,Null,Oceania,326,Phyllopteryx,taeniolatus,Seadrpuff
+417,Oarfish,Healthy,150.0,6,365,Null,North America,327,Regalecus,glesne,Oarfishbop
+418,Northern Harrier,Recovering,0.35,2,366,Null,North America,328,Circus,hudsonius,Harrierpie
+419,Roseate Spoonbill,Healthy,1.2,2,367,Null,North America,329,Platalea,ajaja,Spoonito
+420,American White Ibis,Healthy,1.0,2,368,Null,North America,330,Eudocimus,albus,Ibisster
+421,Wood Stork,Under Treatment,2.5,2,369,Null,North America,331,Mycteria,americana,Storkie
+422,Jabiru,Healthy,8.0,2,370,Null,North America,332,Jabiru,mycteria,Jabiruy
+423,Satin Bowerbird,Healthy,0.2,2,371,Null,Oceania,333,Ptilonorhynchus,violaceus,Bowero
+424,Northern Gannet,Healthy,3.0,2,372,Null,North America,334,Morus,bassanus,Gannetkins
+425,Common Murre,Recovering,1.0,2,373,Null,North America,335,Uria,aalge,Murrbean
+426,Willow Ptarmigan,Under Treatment,0.5,2,374,Null,North America,336,Lagopus,lagopus,Ptarmboo
+427,Ruffed Grouse,Recovering,0.6,2,375,Null,North America,337,Bonasa,umbellus,Grousbug
+428,Grey Partridge,Under Treatment,0.4,2,376,Null,Europe,338,Perdix,perdix,Partrpuff
+429,Common Chaffinch,Recovering,0.025,2,377,Null,Europe,339,Fringilla,coelebs,Chaffbop
+430,Common Starling,Healthy,0.08,2,378,Null,Europe,340,Sturnus,vulgaris,Starlingpie
+431,Common Swift,Healthy,0.045,2,379,Null,Europe,341,Apus,apus,Swiftito
+432,Large Flying Fox,Healthy,1.1,9,380,Null,Asia,342,Pteropus,vampyrus,Rusty
+433,Guereza Colobus,Healthy,9.0,1,381,Null,Africa,343,Colobus,guereza,Colobusie
+434,Vervet Monkey,Recovering,5.0,9,382,Null,Africa,344,Chlorocebus,pygerythrus,Munchkin
+435,Verreaux's Sifaka,Recovering,3.5,1,383,Null,Africa,345,Propithecus,verreauxi,Sifakao
+436,European Polecat,Recovering,1.0,9,192,Null,Europe,63,Mustela,putorius,Polecatkins
+437,Nine-banded Armadillo,Under Treatment,4.0,1,247,Null,North America,226,Dasypus,novemcinctus,Dillo
+438,Collared Peccary,Under Treatment,20.0,9,384,Null,North America,346,Dicotyles,tajacu,Peccarboo
+439,Dall Sheep,Healthy,80.0,1,385,Null,North America,58,Ovis,dalli,Woolly
+440,Klipspringer,Recovering,12.0,9,386,Null,Africa,347,Oreotragus,oreotragus,Klipspuff
+441,Long-nosed Bandicoot,Under Treatment,1.0,1,387,Null,Oceania,348,Perameles,nasuta,Bandibop
+442,Eastern Quoll,Recovering,1.3,9,388,Null,Oceania,282,Dasyurus,viverrinus,Quollpie
+443,Coastal Taipan,Healthy,3.0,3,389,Null,Oceania,288,Oxyuranus,scutellatus,Taipanito
+444,Emerald Tree Boa,Healthy,1.5,3,390,Null,South America,349,Corallus,caninus,Boaster
+445,Green Tree Python,Recovering,1.5,3,391,Null,Oceania,350,Morelia,viridis,Pythonie
+446,Panther Chameleon,Healthy,0.18,3,392,Null,Africa,351,Furcifer,pardalis,Chamy
+447,Surinam Toad,Recovering,0.15,3,393,Null,South America,352,Pipa,pipa,Toado
+448,Golden Mantella,Recovering,0.002,3,394,Null,Africa,353,Mantella,aurantiaca,Mantellakins
+449,Spring Peeper,Healthy,0.005,3,395,Null,North America,354,Pseudacris,crucifer,Peeperbean
+450,Pacific Tree Frog,Healthy,0.012,3,396,Null,North America,354,Pseudacris,regilla,Jumpy
+451,Australian Lungfish,Healthy,30.0,6,397,Null,Oceania,355,Neoceratodus,forsteri,Lungfishbug
+452,Megamouth Shark,Recovering,600.0,6,398,Null,Asia,356,Megachasma,pelagios,Sharky
+453,Lemon Shark,Under Treatment,150.0,6,399,Null,North America,357,Negaprion,brevirostris,Mako
+454,Oceanic Whitetip Shark,Healthy,130.0,6,400,Null,North America,134,Carcharhinus,longimanus,Finley
+455,Porbeagle,Recovering,100.0,6,401,Null,North America,358,Lamna,nasus,Porbito
+456,Cookiecutter Shark,Healthy,0.7,6,402,Null,North America,359,Isistius,brasiliensis,Mako
+457,Lanternfish,Under Treatment,0.008,6,403,Null,North America,360,Myctophum,punctatum,Lantie
+458,Viperfish,Healthy,0.03,6,404,Null,North America,361,Chauliodus,sloani,Vipery
+459,Gulper Eel,Under Treatment,0.7,6,405,Null,North America,362,Eurypharynx,pelecanoides,Eelo
+460,Bonnethead,Under Treatment,10.0,6,406,Null,North America,127,Sphyrna,tiburo,Bonnkins
+461,Common Guitarfish,Under Treatment,6.0,6,407,Null,Europe,363,Rhinobatos,rhinobatos,Guitabean
+462,Common Torpedo,Recovering,7.0,6,408,Null,Europe,364,Torpedo,torpedo,Torpedoboo
+463,Red Abalone,Healthy,1.0,6,409,Null,North America,365,Haliotis,rufescens,Abalonbug
+464,Sea Cucumber,Under Treatment,0.5,6,410,Null,Asia,366,Holothuria,edulis,Cucumberpuff
+465,Sand Dollar,Recovering,0.03,6,411,Null,North America,367,Echinarachnius,parma,Dollarbop
+466,Gumboot Chiton,Under Treatment,0.8,6,412,Null,North America,368,Cryptochiton,stelleri,Chitonpie
+467,Feather Star,Under Treatment,0.02,6,413,Null,Europe,369,Antedon,bifida,Starito
+468,Brittle Star,Recovering,0.015,6,414,Null,Europe,370,Ophiothrix,fragilis,Starster
+469,Box Jellyfish,Recovering,2.0,6,415,Null,Oceania,371,Chironex,fleckeri,Jellie
+470,Moon Jellyfish,Recovering,0.2,6,416,Null,North America,372,Aurelia,aurita,Jelly
+471,Pistol Shrimp,Recovering,0.005,6,417,Null,Asia,373,Alpheus,digitalis,Shrimpo
+472,Japanese Spider Crab,Recovering,18.0,6,418,Null,Asia,374,Macrocheira,kaempferi,Crabkins
+473,Vampire Squid,Under Treatment,0.7,6,419,Null,North America,375,Vampyroteuthis,infernalis,Squidbean
+474,Dumbo Octopus,Under Treatment,0.3,6,420,Null,North America,376,Grimpoteuthis,spp.,Octopusboo
+475,Giant Pacific Octopus,Recovering,30.0,6,421,Null,North America,377,Enteroctopus,dofleini,Octopusbug
+476,Water Bear,Under Treatment,5e-07,6,422,Null,Europe,378,Milnesium,tardigradum,Bobo
+477,Velvet Worm,Under Treatment,0.005,3,423,Null,South America,379,Peripatus,spp.,Wormbop
+478,Sea Angel,Recovering,0.003,6,424,Null,North America,380,Clione,limacina,Angelpie
+479,Crown-of-thorns Starfish,Under Treatment,3.0,6,425,Null,Oceania,381,Acanthaster,planci,Starfishito
+480,Carpenter Bee,Under Treatment,0.0015,3,426,Null,North America,382,Xylocopa,virginica,Bester
+481,Honey Badger,Under Treatment,12.0,1,427,Null,Africa,383,Mellivora,capensis,Bergy
+482,Arctic Fox,Under Treatment,3.5,9,428,Null,North America,10,Vulpes,lagopus,Fenn
+483,Japanese Macaque,Recovering,10.0,1,429,Null,Asia,384,Macaca,fuscata,Macaquo
+484,Pygmy Hippopotamus,Healthy,240.0,9,430,Null,Africa,385,Choeropsis,liberiensis,Holly
+485,Geoffroy's Spider Monkey,Healthy,8.0,1,431,Null,North America,386,Ateles,geoffroyi,Munchkin
+486,Common Squirrel Monkey,Recovering,0.75,9,432,Null,South America,387,Saimiri,sciureus,Coco
+487,Red-necked Wallaby,Recovering,18.0,1,433,Null,Oceania,388,Notamacropus,rufogriseus,Wallabbug
+488,Alligator Snapping Turtle,Under Treatment,80.0,3,434,Null,North America,389,Macrochelys,temminckii,Tuck
+489,Indian Rhinoceros,Under Treatment,2200.0,9,435,Null,Asia,251,Rhinoceros,unicornis,Nosey
+490,Sumatran Rhinoceros,Recovering,800.0,1,436,Null,Asia,390,Dicerorhinus,sumatrensis,Rocky
+491,Przewalski's Horse,Recovering,300.0,9,437,Null,Asia,26,Equus,ferus,Misty
+492,Goodfellow's Tree-kangaroo,Under Treatment,7.5,1,438,Null,Oceania,391,Dendrolagus,goodfellowi,Joey
+493,Harpy Eagle,Healthy,4.8,2,439,Null,North America,392,Harpia,harpyja,Eaglet
+494,Bearded Vulture,Under Treatment,5.7,2,440,Null,Europe,393,Gypaetus,barbatus,Vultury
+495,Turkey Vulture,Recovering,1.5,2,441,Null,North America,394,Cathartes,aura,Vulturo
+496,Great Blue Heron,Healthy,2.5,2,442,Null,North America,202,Ardea,herodias,Heronkins
+497,Eurasian Eagle-Owl,Recovering,2.7,2,443,Null,Europe,101,Bubo,bubo,Olive
+498,Spix's Macaw,Healthy,0.0,2,444,Null,South America,395,Cyanopsitta,spixii,Macawboo
+499,Pileated Woodpecker,Under Treatment,0.29,2,445,Null,North America,396,Dryocopus,pileatus,Woodpbug
+500,Northern Flicker,Healthy,0.13,2,446,Null,North America,397,Colaptes,auratus,Flickerpuff
+501,Common Buzzard,Recovering,0.83,2,447,Null,Europe,104,Buteo,buteo,Buzzardbop
+502,Rose-ringed Parakeet,Healthy,0.12,2,448,Null,Africa,398,Psittacula,krameri,Parakeetpie
+503,Muscovy Duck,Recovering,2.4,2,449,Null,North America,399,Cairina,moschata,Quackers
+504,White-tailed Eagle,Healthy,4.7,2,450,Null,Europe,12,Haliaeetus,albicilla,Buddy
+505,Philippine Eagle,Recovering,5.2,2,451,Null,Asia,400,Pithecophaga,jefferyi,Eaglet
+506,Great Egret,Under Treatment,0.87,2,452,Null,North America,202,Ardea,alba,Egrety
+507,Little Penguin,Under Treatment,1.1,2,453,Null,Oceania,401,Eudyptula,minor,Pip
+508,African Penguin,Healthy,3.1,2,454,Null,Africa,402,Spheniscus,demersus,Penny
+509,Gentoo Penguin,Recovering,5.9,2,455,Null,Antarctica,403,Pygoscelis,papua,Waddles
+510,Red Kite,Healthy,1.1,2,456,Null,Europe,404,Milvus,milvus,Kitboo
+511,Steller's Sea Eagle,Healthy,7.8,2,457,Null,Asia,12,Haliaeetus,pelagicus,Eaglet
+512,Burrowing Owl,Recovering,0.15,2,458,Null,North America,405,Athene,cunicularia,Olive
+513,King Penguin,Healthy,11.7,2,459,Null,South America,7,Aptenodytes,patagonicus,Pip
+514,Adélie Penguin,Recovering,4.8,2,460,Null,Antarctica,403,Pygoscelis,adeliae,Penny
+515,Tawny Owl,Healthy,0.47,2,461,Null,Europe,406,Strix,aluco,Olive
+516,Ortolan Bunting,Under Treatment,0.02,2,462,Null,Europe,407,Emberiza,hortulana,Buntingster
+517,Rook,Under Treatment,0.45,2,463,Null,Europe,109,Corvus,frugilegus,Rookie
+518,Hooded Crow,Healthy,0.43,2,464,Null,Europe,109,Corvus,cornix,Crowy
+519,Australian Magpie,Healthy,0.28,2,465,Null,Oceania,408,Gymnorhina,tibicen,Magpio
+520,Killdeer,Healthy,0.09,2,466,Null,North America,409,Charadrius,vociferus,Killdeerkins
+521,Common Myna,Recovering,0.12,2,467,Null,Asia,410,Acridotheres,tristis,Mynabean
+522,Monk Parakeet,Under Treatment,0.12,2,468,Null,South America,411,Myiopsitta,monachus,Parakeetboo
+523,Rock Ptarmigan,Recovering,0.54,2,469,Null,North America,336,Lagopus,muta,Ptarmbug
+524,Carrion Crow,Recovering,0.45,2,470,Null,Europe,109,Corvus,corone,Crowpuff
+525,Eurasian Jay,Healthy,0.17,2,471,Null,Europe,412,Garrulus,glandarius,Jabop
+526,Wedge-tailed Eagle,Healthy,3.4,2,472,Null,Oceania,105,Aquila,audax,Eaglet
+527,Black Swan,Healthy,5.6,2,473,Null,Oceania,120,Cygnus,atratus,Pearl
+528,Western Capercaillie,Recovering,4.1,2,474,Null,Europe,413,Tetrao,urogallus,Caperster
+529,Gyrfalcon,Healthy,1.4,2,475,Null,North America,108,Falco,rusticolus,Gyrfaie
+530,Hoatzin,Recovering,0.7,2,476,Null,South America,414,Opisthocomus,hoazin,Hoatziny
+531,Ivory-billed Woodpecker,Under Treatment,0.51,2,477,Null,North America,415,Campephilus,principalis,Woodpo
+532,Mandarin Duck,Under Treatment,0.57,2,478,Null,Asia,416,Aix,galericulata,Ducky
+533,Western Jackdaw,Recovering,0.23,2,479,Null,Europe,417,Coloeus,monedula,Jackdawbean
+534,Greater Roadrunner,Under Treatment,0.38,2,480,Null,North America,418,Geococcyx,californianus,Roadrboo
+535,Eurasian Sparrowhawk,Healthy,0.22,2,481,Null,Europe,419,Accipiter,nisus,Sparrbug
+536,Black Kite,Healthy,0.73,2,482,Null,Europe,404,Milvus,migrans,Kitpuff
+537,Merlin,Recovering,0.19,2,483,Null,North America,108,Falco,columbarius,Merlinbop
+538,Long-tailed Tit,Healthy,0.008,2,484,Null,Europe,420,Aegithalos,caudatus,Titpie
+539,Razorbill,Recovering,0.61,2,485,Null,North America,421,Alca,torda,Razorito
+540,Bee Hummingbird,Under Treatment,0.0023,2,486,Null,North America,422,Mellisuga,helenae,Hummister
+541,Egyptian Goose,Healthy,1.9,2,487,Null,Africa,423,Alopochen,aegyptiaca,Goosey
+542,American Kestrel,Recovering,0.12,2,488,Null,North America,108,Falco,sparverius,Kestrely
+543,Black Vulture,Healthy,1.9,2,489,Null,North America,424,Coragyps,atratus,Vulturo
+544,European Goldfinch,Healthy,0.016,2,490,Null,Europe,425,Carduelis,carduelis,Goldfkins
+545,Anhinga,Under Treatment,1.35,2,491,Null,North America,426,Anhinga,anhinga,Anhingabean
+546,Common Wood Pigeon,Healthy,0.5,2,492,Null,Europe,119,Columba,palumbus,Pigeonboo
+547,Slow Loris,Healthy,0.64,9,493,Null,Asia,427,Nycticebus,coucang,Lorisbug
+548,Asiatic Black Bear,Under Treatment,130.0,1,494,Null,Asia,9,Ursus,thibetanus,Bobo
+549,Kinkajou,Recovering,3.3,9,495,Null,North America,428,Potos,flavus,Kinkajoubop
+550,Asian Palm Civet,Under Treatment,3.0,1,496,Null,Asia,429,Paradoxurus,hermaphroditus,Civetpie
+551,Portuguese Man o' War,Healthy,0.0,6,497,Null,Oceans,430,Physalia,physalis,Warito
+552,Binturong,Healthy,14.0,9,498,Null,Asia,431,Arctictis,binturong,Bintuster
+553,Maned Wolf,Healthy,22.0,1,499,Null,South America,432,Chrysocyon,brachyurus,Wolfie
+554,Mourning Dove,Under Treatment,0.13,2,500,Null,North America,433,Zenaida,macroura,Dovy
+555,Naked Mole-Rat,Recovering,0.035,9,501,Null,Africa,434,Heterocephalus,glaber,Rato
+556,Rhesus Macaque,Healthy,8.0,1,502,Null,Asia,384,Macaca,mulatta,Macaqukins
+557,Beluga Sturgeon,Healthy,0.0,6,503,Null,Europe,435,Huso,huso,Sturgeonbean
+558,Markhor,Under Treatment,95.0,9,504,Null,Asia,55,Capra,falconeri,Markhorboo
+559,Yellow-bellied Sea Snake,Under Treatment,0.0,3,505,Null,Oceans,436,Hydrophis,platurus,Sassy
+560,Common Eland,Recovering,600.0,1,506,Null,Africa,437,Taurotragus,oryx,Elandpuff
+561,Common Cuckoo,Under Treatment,0.12,2,507,Null,Europe,438,Cuculus,canorus,Cuckoobop
+562,Arabian Oryx,Recovering,150.0,9,508,Null,Asia,439,Oryx,leucoryx,Oryxpie
+563,Great Cormorant,Recovering,3.1,2,509,Null,Europe,440,Phalacrocorax,carbo,Cormoito
+564,Resplendent Quetzal,Recovering,0.0,2,510,Null,North America,441,Pharomachrus,mocinno,Quetzalster
+565,Laughing Kookaburra,Under Treatment,0.5,2,511,Null,Oceania,442,Dacelo,novaeguineae,Kookaie
+566,Greater Kudu,Under Treatment,220.0,1,512,Null,Africa,443,Tragelaphus,strepsiceros,Kuduy
+567,Blue Marlin,Under Treatment,150.0,6,513,Null,Oceans,444,Makaira,nigricans,Marlino
+568,White-nosed Coati,Healthy,4.0,9,514,Null,North America,445,Nasua,narica,Coatikins
+569,European Herring Gull,Healthy,1.0,2,515,Null,Europe,446,Larus,argentatus,Gullbean
+570,Mongolian Gerbil,Healthy,0.096,1,516,Null,Asia,447,Meriones,unguiculatus,Gerbilboo
+571,American Flamingo,Under Treatment,3.0,2,517,Null,North America,42,Phoenicopterus,ruber,Flossie
+572,Laughing Gull,Under Treatment,0.31,2,518,Null,North America,448,Leucophaeus,atricilla,Gullpuff
+573,Double-crested Cormorant,Recovering,1.8,2,519,Null,North America,449,Nannopterum,auritum,Cormobop
