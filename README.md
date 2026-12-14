@@ -11,7 +11,7 @@ Instructions
      - First execute the genus.csv and habitat.csv files.
      - Next, the species.csv and then speciesHabitat.csv.
      - Next, animal.csv then the bird.csv and finally reptile.csv.
-     - Finally, use the employee.csv, vet.csv, cusotmer.csv, and membership.csv files to           populate the reaming tables.
+     - Finally, use the employee.csv, vet.csv, cusotmer.csv, and membership.csv files to populate the reaming tables.
 3b. Just import the sampleDate.sql file.
 4. Use test.sql to see possible queries.
    
